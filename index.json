@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": 1797734718406,
+  "generatedAt": 1797820850643,
   "sourceRepo": "lkuliuying/githubsp-store",
   "categories": [
     {
@@ -56,7 +56,8 @@
         "pot",
         "upscayl",
         "cherry-studio",
-        "ollama"
+        "ollama",
+        "vibe"
       ]
     },
     {
@@ -82,7 +83,8 @@
         "sharex",
         "whisper-desktop",
         "screen-to-gif",
-        "handbrake"
+        "handbrake",
+        "picview"
       ]
     },
     {
@@ -133,9 +135,9 @@
         "smartScreenTip": true
       },
       "latestSnapshot": {
-        "tag": "v2.2.8",
-        "publishedAt": 1796894653000,
-        "summaryZh": "内容被过滤时，提示会更具体。打开账户子菜单后按 Esc，只会收起这一层菜单。",
+        "tag": "v2.2.9",
+        "publishedAt": 1797738604000,
+        "summaryZh": "修复了助手没有默认模型时，选好模型仍无法发送或重新生成回复的问题。坚果云备份现在可以看到第一屏之外的文件夹。",
         "stars": 54579
       },
       "homepage": "https://www.cherry-ai.com/",
@@ -602,9 +604,9 @@
         "smartScreenTip": true
       },
       "latestSnapshot": {
-        "tag": "v32.8.8",
-        "publishedAt": 1797323132000,
-        "summaryZh": "从命令行打开文件时，即使窗口已经打开也能正确找到相对路径。文件不存在时的提示也更准确。",
+        "tag": "v33.0.6",
+        "publishedAt": 1797804056000,
+        "summaryZh": "打开没有响应的网络共享配置时，应用不再一直卡住。微软商店版补齐了程序和组件的签名，可避免部分 Windows 规则拦截它们。",
         "stars": 64528
       },
       "alternativesForKeywords": [
@@ -724,9 +726,9 @@
         "smartScreenTip": true
       },
       "latestSnapshot": {
-        "tag": "1.11.2",
-        "publishedAt": 1780859305000,
-        "summaryZh": "修复了部分无损视频转换任务会崩溃的问题。Windows 版需要安装 .NET 10 桌面运行时。",
+        "tag": "1.12.0",
+        "publishedAt": 1797793339000,
+        "summaryZh": "新增了去除爆音、降低底噪和增强对白等音频滤镜。修复了部分音轨与画面不同步，以及输出 MOV 时字幕重叠的问题。",
         "stars": 25449
       },
       "homepage": "https://handbrake.fr/",
@@ -1476,9 +1478,9 @@
         "smartScreenTip": true
       },
       "latestSnapshot": {
-        "tag": "v3.7.24",
-        "publishedAt": 1795108816000,
-        "summaryZh": "新增直接接入 OpenAI 的选项，支持新版对话接口。也调整了应用生成授权标识的方式。"
+        "tag": "v3.7.27",
+        "publishedAt": 1797799905000,
+        "summaryZh": "修复了退出共享笔记后，其他成员的部分内容可能一起被删除的问题。重新加密遇到只读共享内容时，不再产生冲突或重复提示。"
       },
       "homepage": "https://joplinapp.org/",
       "alternativesForKeywords": [
@@ -1645,6 +1647,71 @@
         "git-gui",
         "git-client"
       ]
+    },
+    {
+      "id": "vibe",
+      "repository": "thewh1teagle/vibe",
+      "name": "Vibe",
+      "tagline": "把长录音整理成文字和字幕",
+      "summary": "可以在电脑上把课程和访谈录音转成文字，也能区分说话人并导出字幕。首次使用需下载语音模型，基础转写可在本机完成。",
+      "category": "ai",
+      "tags": [
+        "录音转写",
+        "字幕",
+        "说话人区分",
+        "本地AI"
+      ],
+      "featured": false,
+      "beginnerBadges": [
+        "免费开源",
+        "需下载模型"
+      ],
+      "gpuHint": "optional_gpu",
+      "installStrategy": {
+        "preferredMode": "installer",
+        "assetPatterns": {
+          "installerX64": "vibe_{version}_x64-setup.exe"
+        },
+        "smartScreenTip": true
+      },
+      "latestSnapshot": {
+        "tag": "v3.4.0",
+        "publishedAt": 1796164266000,
+        "summaryZh": "新增录音状态显示，可以看见哪些音源正在录制。录音期间如果程序意外退出，重开后可以尝试恢复已录下的内容。"
+      }
+    },
+    {
+      "id": "picview",
+      "repository": "Ruben2776/PicView",
+      "name": "PicView",
+      "tagline": "浏览照片和漫画压缩包",
+      "summary": "可以用缩略图浏览整文件夹照片，也能打开 HEIC、动态 WebP 和漫画压缩包。需要简单处理图片时，可以直接裁剪、调整尺寸或转换格式。",
+      "category": "media",
+      "tags": [
+        "看图",
+        "照片",
+        "缩略图",
+        "漫画"
+      ],
+      "featured": false,
+      "beginnerBadges": [
+        "免费开源",
+        "可选便携版"
+      ],
+      "gpuHint": "none",
+      "installStrategy": {
+        "preferredMode": "installer",
+        "assetPatterns": {
+          "installerX64": "Setup-PicView-v{version}-win-x64.exe",
+          "portableX64": "PicView-v{version}-win-x64.zip"
+        },
+        "smartScreenTip": true
+      },
+      "latestSnapshot": {
+        "tag": "5.3.0",
+        "publishedAt": 1796116143000,
+        "summaryZh": "大型矢量图片打开得更快，图库里也能显示它们的缩略图。每个文件夹可以记住自己的排序方式，也能按照片拍摄日期排列。"
+      }
     }
   ]
 }
