@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": 1797907520289,
+  "generatedAt": 1797996410144,
   "sourceRepo": "lkuliuying/githubsp-store",
   "categories": [
     {
@@ -57,7 +57,8 @@
         "upscayl",
         "cherry-studio",
         "ollama",
-        "vibe"
+        "vibe",
+        "anythingllm"
       ]
     },
     {
@@ -85,7 +86,8 @@
         "screen-to-gif",
         "handbrake",
         "picview",
-        "subtitle-edit"
+        "subtitle-edit",
+        "audacity"
       ]
     },
     {
@@ -99,7 +101,8 @@
         "powertoys",
         "joplin",
         "drawio",
-        "pdf-arranger"
+        "pdf-arranger",
+        "windirstat"
       ]
     }
   ],
@@ -137,10 +140,10 @@
         "smartScreenTip": true
       },
       "latestSnapshot": {
-        "tag": "v2.2.10",
-        "publishedAt": 1797870529000,
-        "summaryZh": "新增独立的定时任务记录和工作台，可集中查看文件、终端和修改结果，还能管理智能助手和扩展。修复部分模型回复为空、深色界面显示异常等问题，长对话打开更快。",
-        "stars": 54682
+        "tag": "v2.2.11",
+        "publishedAt": 1797986215000,
+        "summaryZh": "现在可逐项管理助手工具与自动审批权限，用量统计也支持按助手查看和导出。增加多种模型，并修复聊天快捷键失效、长对话压缩及任务记录显示问题。",
+        "stars": 54721
       },
       "homepage": "https://www.cherry-ai.com/",
       "alternativesForKeywords": [
@@ -181,7 +184,7 @@
         "tag": "v0.8.8",
         "publishedAt": 1793158314000,
         "summaryZh": "这次更新修补了安全问题。开启本机接口时，可以指定允许访问的主机。",
-        "stars": 46804
+        "stars": 46823
       },
       "homepage": "https://jan.ai/",
       "alternativesForKeywords": [
@@ -221,7 +224,7 @@
         "tag": "v0.40.25",
         "publishedAt": 1797671399000,
         "summaryZh": "新增 Muse Glimmer 1.5 模型，并改进了对 Mistral 5 模型的支持。修复了部分模型把提示里的普通文字误认成内部控制指令的问题。",
-        "stars": 190984
+        "stars": 191101
       },
       "homepage": "https://ollama.com/",
       "alternativesForKeywords": [
@@ -262,7 +265,7 @@
         "tag": "v0.10.3",
         "publishedAt": 1796658757000,
         "summaryZh": "加入了 Cohere 2.0 模型。修复了程序首次启动时可能忽略远程控制参数的问题。",
-        "stars": 43437
+        "stars": 43554
       },
       "alternativesForKeywords": [
         "dictation",
@@ -301,7 +304,7 @@
         "tag": "v2.15.0",
         "publishedAt": 1735134274000,
         "summaryZh": "新增高保真放大模型，界面也支持中文等多种语言。新版安装包修正了高保真模型无法工作的问题。",
-        "stars": 54696
+        "stars": 54743
       },
       "homepage": "https://upscayl.org/",
       "alternativesForKeywords": [
@@ -342,7 +345,7 @@
         "tag": "3.0.7",
         "publishedAt": 1746839641000,
         "summaryZh": "这次主要更新了 Mac 版的签名和截图功能。发布说明没有列出 Windows 专属变化。",
-        "stars": 19276
+        "stars": 19270
       },
       "alternativesForKeywords": [
         "ocr",
@@ -381,7 +384,7 @@
         "tag": "v12.1.0",
         "publishedAt": 1771852172000,
         "summaryZh": "增加了 DeepL、腾讯云等翻译选项，也能查更多词典。代理开关设置错误的问题已修复。",
-        "stars": 18174
+        "stars": 18173
       }
     },
     {
@@ -416,7 +419,7 @@
         "tag": "v3.10.0",
         "publishedAt": 1740444099000,
         "summaryZh": "添加模型时，在线服务现在有单独的入口。配置 Groq、OpenAI 和 Mistral 更方便了。",
-        "stars": 77331
+        "stars": 77335
       },
       "alternativesForKeywords": [
         "rag",
@@ -456,7 +459,7 @@
         "tag": "1.12.0",
         "publishedAt": 1690031666000,
         "summaryZh": "更新了界面和说明中的模型下载地址。用麦克风录音时，识别卡住并丢失音频的情况有所减少。",
-        "stars": 10720
+        "stars": 10721
       },
       "alternativesForKeywords": [
         "whisper",
@@ -498,7 +501,7 @@
         "tag": "v4.0.60",
         "publishedAt": 1797866693000,
         "summaryZh": "切换服务商后可以一键重启桌面编程助手，新版 OpenClaw 会话也能浏览和搜索。修复部分服务商导致 Codex 长对话无法继续的问题，并减少长会话上传的数据量。",
-        "stars": 163011
+        "stars": 163299
       }
     },
     {
@@ -534,7 +537,7 @@
         "tag": "4.6.0",
         "publishedAt": 1796057296000,
         "summaryZh": "预览字体时能更自然地跟随深色主题。也能预览 WOFF2 图标字体了。",
-        "stars": 26425
+        "stars": 26445
       }
     },
     {
@@ -569,7 +572,7 @@
         "tag": "v2.1.4",
         "publishedAt": 1789902681000,
         "summaryZh": "修正了部分电脑上读不到 Firefox 书签的问题。日志里无关紧要的提示也更少了。",
-        "stars": 16399
+        "stars": 16418
       },
       "alternativesForKeywords": [
         "launcher",
@@ -609,7 +612,7 @@
         "tag": "v33.0.6",
         "publishedAt": 1797804056000,
         "summaryZh": "打开没有响应的网络共享配置时，应用不再一直卡住。微软商店版补齐了程序和组件的签名，可避免部分 Windows 规则拦截它们。",
-        "stars": 64558
+        "stars": 64576
       },
       "alternativesForKeywords": [
         "diagram",
@@ -649,7 +652,7 @@
         "tag": "v22.5.0",
         "publishedAt": 1795717667000,
         "summaryZh": "截图识字时可以保留原来的段落。开启历史文字搜索后，输入图中的字就能找回截图。",
-        "stars": 42532
+        "stars": 42583
       },
       "homepage": "https://getsharex.com/",
       "alternativesForKeywords": [
@@ -692,7 +695,7 @@
         "tag": "2.43.2",
         "publishedAt": 1785261168000,
         "summaryZh": "修复了搭配新版 FFmpeg 导入和导出视频时的问题。还处理了可能导致内存占用不断增加的情况。",
-        "stars": 28101
+        "stars": 28106
       },
       "alternativesForKeywords": [
         "gif-recorder"
@@ -731,7 +734,7 @@
         "tag": "1.12.0",
         "publishedAt": 1797793339000,
         "summaryZh": "新增了去除爆音、降低底噪和增强对白等音频滤镜。修复了部分音轨与画面不同步，以及输出 MOV 时字幕重叠的问题。",
-        "stars": 25477
+        "stars": 25505
       },
       "homepage": "https://handbrake.fr/",
       "alternativesForKeywords": [
@@ -772,7 +775,7 @@
         "tag": "2.8.7",
         "publishedAt": 1797546906000,
         "summaryZh": "更新了视频解码和画面显示组件。读取媒体文件信息的组件也一并升级。",
-        "stars": 16464
+        "stars": 16473
       }
     },
     {
@@ -809,7 +812,7 @@
         "tag": "33.0.3",
         "publishedAt": 1795313195000,
         "summaryZh": "修复了上一版在部分老款处理器上崩溃的问题。使用这些处理器的 Windows 用户会直接受益。",
-        "stars": 81405
+        "stars": 81481
       },
       "homepage": "https://obsproject.com/",
       "alternativesForKeywords": [
@@ -850,7 +853,7 @@
         "tag": "v1.19.1",
         "publishedAt": 1797081729000,
         "summaryZh": "向收藏设备发送文件时会核对已保存的设备身份。一次导入很多文件时也会显示加载提示。",
-        "stars": 104942
+        "stars": 105656
       },
       "homepage": "https://localsend.org/",
       "alternativesForKeywords": [
@@ -892,7 +895,7 @@
         "tag": "v2.0.0",
         "publishedAt": 1795649908000,
         "summaryZh": "新增 FTP 等下载方式。还可以按文件后缀把下载内容自动分到不同文件夹。",
-        "stars": 30196
+        "stars": 30344
       },
       "alternativesForKeywords": [
         "downloader",
@@ -931,7 +934,7 @@
         "tag": "v2.7.1",
         "publishedAt": 1797663809000,
         "summaryZh": "单个链接可以直接改文件名。批量下载支持按顺序编号，还能先预览改名结果。",
-        "stars": 59850
+        "stars": 60002
       }
     },
     {
@@ -967,7 +970,7 @@
         "tag": "11.5.0",
         "publishedAt": 1796458464000,
         "summaryZh": "侧栏里的书签、文件系统和历史记录可以分开隐藏。只保留常用入口，找文件更方便。",
-        "stars": 8305
+        "stars": 8318
       },
       "alternativesForKeywords": [
         "archiver",
@@ -1007,7 +1010,7 @@
         "tag": "v2.2.0",
         "publishedAt": 1796725053000,
         "summaryZh": "修复了同步设备之间的数据隔离问题。此前受信任设备可能读到原本发往其他文件夹的部分数据。",
-        "stars": 91869
+        "stars": 92030
       },
       "alternativesForKeywords": [
         "file-sync"
@@ -1042,10 +1045,10 @@
         "smartScreenTip": true
       },
       "latestSnapshot": {
-        "tag": "v0.102.3290",
-        "publishedAt": 1796101157000,
-        "summaryZh": "改进了升级过程，修正了跨电脑控制时的地址映射和剪贴板传文件问题。生成的诊断报告也更适合分享。",
-        "stars": 142567
+        "tag": "v0.103.3551",
+        "publishedAt": 1797926478000,
+        "summaryZh": "启动时只加载已启用的工具，减少卡顿和崩溃，同时新增快捷托盘菜单、性能监控面板和以 JPG 格式粘贴图片功能。无界鼠标连接的多台电脑需要升级到相同版本。",
+        "stars": 142772
       },
       "alternativesForKeywords": [
         "fancyzones",
@@ -1083,7 +1086,7 @@
         "tag": "v4.16",
         "publishedAt": 1794920566000,
         "summaryZh": "绕开了部分主板固件读取 NTFS 时的问题。更多电脑能在启动时正常校验安装介质。",
-        "stars": 38750
+        "stars": 38788
       },
       "homepage": "https://rufus.ie/",
       "alternativesForKeywords": [
@@ -1122,7 +1125,7 @@
         "tag": "v2027.1.0",
         "publishedAt": 1796846276000,
         "summaryZh": "新增 Microsoft Store 和 Python 工具管理等来源。软件更新被占用阻止时，可以看到是哪个程序在占用。",
-        "stars": 27882
+        "stars": 27933
       }
     },
     {
@@ -1157,7 +1160,7 @@
         "tag": "v6.0.6",
         "publishedAt": 1792629843000,
         "summaryZh": "清理速度有所提升，新增针对 Helium 和 Docker 的清理项目。Chrome 等浏览器可清理的内容也更多了。",
-        "stars": 7839
+        "stars": 7858
       }
     },
     {
@@ -1710,9 +1713,9 @@
         "smartScreenTip": true
       },
       "latestSnapshot": {
-        "tag": "5.3.0",
-        "publishedAt": 1796116143000,
-        "summaryZh": "大型矢量图片打开得更快，图库里也能显示它们的缩略图。每个文件夹可以记住自己的排序方式，也能按照片拍摄日期排列。"
+        "tag": "5.3.1",
+        "publishedAt": 1797933870000,
+        "summaryZh": "新增透明、模糊等窗口背景选项，支持修改 PNG 和 WebP 图片的部分信息，打开非标准色彩配置的图片也更快。修复动态照片播放崩溃、缩放尺寸不准确和拍摄日期排序错误等问题。"
       }
     },
     {
@@ -1816,6 +1819,104 @@
         "tag": "1.14.0",
         "publishedAt": 1779508027000,
         "summaryZh": "新增奇偶页互换和更多大幅纸张尺寸，导出时可以重建文档书签。修复误拖动造成的未保存提示，并更新 Windows 版本的依赖组件。"
+      }
+    },
+    {
+      "id": "windirstat",
+      "repository": "windirstat/windirstat",
+      "name": "WinDirStat 磁盘空间分析",
+      "tagline": "找出哪些文件和文件夹最占空间",
+      "summary": "免费开源的磁盘空间查看工具，用彩色面积图快速找到占空间的大文件和文件夹。可以先查看具体位置，再自行决定是否清理。",
+      "category": "system",
+      "tags": [
+        "磁盘分析",
+        "大文件",
+        "空间占用",
+        "可视化"
+      ],
+      "featured": false,
+      "beginnerBadges": [
+        "免费开源"
+      ],
+      "gpuHint": "none",
+      "installStrategy": {
+        "preferredMode": "installer",
+        "assetPatterns": {
+          "installerX64": "WinDirStat-x64.msi",
+          "installerArm64": "WinDirStat-arm64.msi"
+        },
+        "smartScreenTip": true
+      },
+      "latestSnapshot": {
+        "tag": "release/v2.9.3",
+        "publishedAt": 1791759601000,
+        "summaryZh": "加快 NTFS 磁盘扫描，降低文件监视和遍历时的内存占用。修复横向滚动时列表列错位的问题。"
+      }
+    },
+    {
+      "id": "anythingllm",
+      "repository": "Mintplex-Labs/anything-llm",
+      "name": "AnythingLLM",
+      "tagline": "让 AI 阅读自己的文档并回答问题",
+      "summary": "开源的 AI 工作台可以导入文档建立知识库，连接本地模型或云端模型进行问答。桌面版提供基础功能，本地模型需要下载并占用硬件资源，部分高级功能和云端服务可能收费。",
+      "category": "ai",
+      "tags": [
+        "文档问答",
+        "知识库",
+        "本地模型",
+        "AI助手"
+      ],
+      "featured": false,
+      "beginnerBadges": [
+        "支持本地模型",
+        "需下载模型",
+        "云端按需付费"
+      ],
+      "gpuHint": "optional_gpu",
+      "installStrategy": {
+        "preferredMode": "installer",
+        "assetPatterns": {
+          "installerX64": "AnythingLLMDesktop.exe",
+          "installerArm64": "AnythingLLMDesktop-Arm64.exe"
+        },
+        "smartScreenTip": true
+      },
+      "latestSnapshot": {
+        "tag": "v1.21.0",
+        "publishedAt": 1796951515000,
+        "summaryZh": "新增自定义数据存放位置，可将文档、聊天记录和模型移动到其他磁盘，Windows 安装更快且安装包更小。旧内置模型引擎和 Chroma Cloud 支持已移除，相关用户需要按提示迁移。"
+      }
+    },
+    {
+      "id": "audacity",
+      "repository": "audacity/audacity",
+      "name": "Audacity 音频编辑器",
+      "tagline": "剪辑录音和处理音频文件",
+      "summary": "免费开源的音频编辑器适合录音、剪切、拼接和调整声音效果，也能将音频导出为常用格式。图形界面适合从简单剪辑上手，不需要付费订阅。",
+      "category": "media",
+      "tags": [
+        "录音",
+        "音频剪辑",
+        "声音处理",
+        "音频导出"
+      ],
+      "featured": false,
+      "beginnerBadges": [
+        "免费开源"
+      ],
+      "gpuHint": "none",
+      "installStrategy": {
+        "preferredMode": "installer",
+        "assetPatterns": {
+          "installerX64": "audacity-win-*-x86_64.msi",
+          "installerArm64": "audacity-win-*-arm64.msi"
+        },
+        "smartScreenTip": true
+      },
+      "latestSnapshot": {
+        "tag": "Audacity-4.0.2",
+        "publishedAt": 1793613694000,
+        "summaryZh": "修复打开和复制项目时可能出现的文件损坏、崩溃及音高异常问题。恢复录音期间自动保存和常用剪辑快捷键，改善窄窗口显示。"
       }
     }
   ]
