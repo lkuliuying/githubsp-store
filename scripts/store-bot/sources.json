@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": 1797996410144,
+  "generatedAt": 1798080652710,
   "sourceRepo": "lkuliuying/githubsp-store",
   "categories": [
     {
@@ -71,7 +71,8 @@
         "peazip",
         "mpc-hc",
         "notepad-plus-plus",
-        "quicklook"
+        "quicklook",
+        "keepassxc"
       ]
     },
     {
@@ -87,7 +88,8 @@
         "handbrake",
         "picview",
         "subtitle-edit",
-        "audacity"
+        "audacity",
+        "shotcut"
       ]
     },
     {
@@ -143,7 +145,7 @@
         "tag": "v2.2.11",
         "publishedAt": 1797986215000,
         "summaryZh": "现在可逐项管理助手工具与自动审批权限，用量统计也支持按助手查看和导出。增加多种模型，并修复聊天快捷键失效、长对话压缩及任务记录显示问题。",
-        "stars": 54721
+        "stars": 54752
       },
       "homepage": "https://www.cherry-ai.com/",
       "alternativesForKeywords": [
@@ -498,10 +500,9 @@
         "smartScreenTip": true
       },
       "latestSnapshot": {
-        "tag": "v4.0.60",
-        "publishedAt": 1797866693000,
-        "summaryZh": "切换服务商后可以一键重启桌面编程助手，新版 OpenClaw 会话也能浏览和搜索。修复部分服务商导致 Codex 长对话无法继续的问题，并减少长会话上传的数据量。",
-        "stars": 163299
+        "tag": "v4.0.61",
+        "publishedAt": 1798038891000,
+        "summaryZh": "Claude Code 的四个模型档位现在可以分别选择模型，后台小任务也能使用更合适的模型。修复部分服务商导致 Codex 无法调用工具的问题，并改善 Antigravity 账号切换和 Windows 更新稳定性。"
       }
     },
     {
@@ -931,10 +932,9 @@
         "smartScreenTip": true
       },
       "latestSnapshot": {
-        "tag": "v2.7.1",
-        "publishedAt": 1797663809000,
-        "summaryZh": "单个链接可以直接改文件名。批量下载支持按顺序编号，还能先预览改名结果。",
-        "stars": 60002
+        "tag": "v2.7.2",
+        "publishedAt": 1797997686000,
+        "summaryZh": "修复重启后下载历史中出现重复记录的问题，删除失败任务时也能正确清理暂停的传输。插件会读取已保存的设置，手机网页端的操作体验有所改善。"
       }
     },
     {
@@ -1408,9 +1408,9 @@
         "smartScreenTip": true
       },
       "latestSnapshot": {
-        "tag": "v2.4.9",
-        "publishedAt": 1795835893000,
-        "summaryZh": "现在能按书名和时间查看阅读统计。笔记也可以用 Markdown 或 HTML 格式编写。"
+        "tag": "v2.5.1",
+        "publishedAt": 1798006232000,
+        "summaryZh": "新增 UMD 电子书格式、自定义文字识别插件及书内页数显示，插件沙箱提升了安全性。优化图片查看和书库列表速度，修复拖入图书后路径丢失及阅读界面遮挡的问题。"
       },
       "alternativesForKeywords": [
         "epub-reader",
@@ -1917,6 +1917,108 @@
         "tag": "Audacity-4.0.2",
         "publishedAt": 1793613694000,
         "summaryZh": "修复打开和复制项目时可能出现的文件损坏、崩溃及音高异常问题。恢复录音期间自动保存和常用剪辑快捷键，改善窄窗口显示。"
+      }
+    },
+    {
+      "id": "shotcut",
+      "repository": "mltframework/shotcut",
+      "name": "Shotcut 视频剪辑器",
+      "tagline": "在时间轴上剪录屏和添加转场",
+      "summary": "免费开源的视频剪辑工具，可用多轨时间轴裁剪录屏、组合素材并添加字幕或转场。基础剪辑完成后即可直接导出成片。",
+      "category": "media",
+      "tags": [
+        "视频剪辑",
+        "多轨时间轴",
+        "字幕",
+        "转场"
+      ],
+      "featured": false,
+      "beginnerBadges": [
+        "免费开源",
+        "可选便携版"
+      ],
+      "gpuHint": "optional_gpu",
+      "installStrategy": {
+        "preferredMode": "installer",
+        "assetPatterns": {
+          "installerX64": "shotcut-win64-{version}.exe",
+          "portableX64": "shotcut-win64-{version}.zip",
+          "installerArm64": "shotcut-win_ARM-{version}.exe",
+          "portableArm64": "shotcut-win_ARM-{version}.zip"
+        },
+        "smartScreenTip": true
+      },
+      "latestSnapshot": {
+        "tag": "v26.11.15",
+        "publishedAt": 1794862878000,
+        "summaryZh": "修复 Windows 下时间轴操作变慢和拖动片段卡顿的问题。新增音频混音助手，并改善部分转场的播放性能。"
+      }
+    },
+    {
+      "id": "keepassxc",
+      "repository": "keepassxreboot/keepassxc",
+      "name": "KeePassXC 密码管理器",
+      "tagline": "将账号密码保存在本地加密资料库",
+      "summary": "免费开源的密码管理工具，可以生成强密码并将登录信息保存到本地加密数据库。可配合浏览器扩展使用，需要妥善保存主密码和数据库备份。",
+      "category": "system",
+      "tags": [
+        "密码管理",
+        "本地加密",
+        "密码生成",
+        "账号安全"
+      ],
+      "featured": false,
+      "beginnerBadges": [
+        "免费开源",
+        "可选便携版"
+      ],
+      "gpuHint": "none",
+      "installStrategy": {
+        "preferredMode": "installer",
+        "assetPatterns": {
+          "installerX64": "KeePassXC-{version}-x64.msi",
+          "portableX64": "KeePassXC-{version}-x64.zip",
+          "installerArm64": "KeePassXC-{version}-ARM64.msi",
+          "portableArm64": "KeePassXC-{version}-ARM64.zip"
+        },
+        "smartScreenTip": true
+      },
+      "latestSnapshot": {
+        "tag": "2.8.0",
+        "publishedAt": 1792619843000,
+        "summaryZh": "新增外部工具同步密码库、自定义快捷键和 Windows ARM64 支持。修复多项密码库导入和浏览器集成安全问题，并改善低配置电脑上的稳定性。"
+      }
+    },
+    {
+      "id": "calibre",
+      "repository": "kovidgoyal/calibre",
+      "name": "Calibre 电子书管理",
+      "tagline": "整理电子书库并转换图书格式",
+      "summary": "免费开源的电子书管理工具，可以分类整理藏书、转换格式和编辑图书信息。适合管理本地书库，也能向兼容的电子阅读器传输图书。",
+      "category": "notes",
+      "tags": [
+        "电子书管理",
+        "格式转换",
+        "书库整理",
+        "阅读器"
+      ],
+      "featured": false,
+      "beginnerBadges": [
+        "免费开源"
+      ],
+      "gpuHint": "none",
+      "installStrategy": {
+        "preferredMode": "installer",
+        "assetPatterns": {
+          "installerX64": "calibre-64bit-{version}.msi",
+          "installerArm64": "calibre-arm64-{version}.msi"
+        },
+        "smartScreenTip": true
+      },
+      "latestSnapshot": {
+        "tag": "v9.21.0",
+        "publishedAt": 1797570490000,
+        "summaryZh": "新增 Windows ARM64 原生版本，并改善书籍编辑后的阅读标注定位和批量修改书籍信息功能。修复多项安全问题，并提高图片格式转换和朗读的稳定性。"
       }
     }
   ]
