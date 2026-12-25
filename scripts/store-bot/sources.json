@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": 1798080652710,
+  "generatedAt": 1798168889312,
   "sourceRepo": "lkuliuying/githubsp-store",
   "categories": [
     {
@@ -104,7 +104,8 @@
         "joplin",
         "drawio",
         "pdf-arranger",
-        "windirstat"
+        "windirstat",
+        "autohotkey"
       ]
     }
   ],
@@ -145,7 +146,7 @@
         "tag": "v2.2.11",
         "publishedAt": 1797986215000,
         "summaryZh": "现在可逐项管理助手工具与自动审批权限，用量统计也支持按助手查看和导出。增加多种模型，并修复聊天快捷键失效、长对话压缩及任务记录显示问题。",
-        "stars": 54752
+        "stars": 54794
       },
       "homepage": "https://www.cherry-ai.com/",
       "alternativesForKeywords": [
@@ -186,7 +187,7 @@
         "tag": "v0.8.8",
         "publishedAt": 1793158314000,
         "summaryZh": "这次更新修补了安全问题。开启本机接口时，可以指定允许访问的主机。",
-        "stars": 46823
+        "stars": 46864
       },
       "homepage": "https://jan.ai/",
       "alternativesForKeywords": [
@@ -223,10 +224,10 @@
         "smartScreenTip": true
       },
       "latestSnapshot": {
-        "tag": "v0.40.25",
-        "publishedAt": 1797671399000,
-        "summaryZh": "新增 Muse Glimmer 1.5 模型，并改进了对 Mistral 5 模型的支持。修复了部分模型把提示里的普通文字误认成内部控制指令的问题。",
-        "stars": 191101
+        "tag": "v0.40.26",
+        "publishedAt": 1798087417000,
+        "summaryZh": "提高 Muse Glimmer 系列模型调用工具的可靠性，并加快兼容 OpenAI 接口的长文本流式回复。修复历史工具调用参数为空时可能报错的问题。",
+        "stars": 191303
       },
       "homepage": "https://ollama.com/",
       "alternativesForKeywords": [
@@ -267,7 +268,7 @@
         "tag": "v0.10.3",
         "publishedAt": 1796658757000,
         "summaryZh": "加入了 Cohere 2.0 模型。修复了程序首次启动时可能忽略远程控制参数的问题。",
-        "stars": 43554
+        "stars": 43795
       },
       "alternativesForKeywords": [
         "dictation",
@@ -306,7 +307,7 @@
         "tag": "v2.15.0",
         "publishedAt": 1735134274000,
         "summaryZh": "新增高保真放大模型，界面也支持中文等多种语言。新版安装包修正了高保真模型无法工作的问题。",
-        "stars": 54743
+        "stars": 54859
       },
       "homepage": "https://upscayl.org/",
       "alternativesForKeywords": [
@@ -347,7 +348,7 @@
         "tag": "3.0.7",
         "publishedAt": 1746839641000,
         "summaryZh": "这次主要更新了 Mac 版的签名和截图功能。发布说明没有列出 Windows 专属变化。",
-        "stars": 19270
+        "stars": 19269
       },
       "alternativesForKeywords": [
         "ocr",
@@ -386,7 +387,7 @@
         "tag": "v12.1.0",
         "publishedAt": 1771852172000,
         "summaryZh": "增加了 DeepL、腾讯云等翻译选项，也能查更多词典。代理开关设置错误的问题已修复。",
-        "stars": 18173
+        "stars": 18167
       }
     },
     {
@@ -461,7 +462,7 @@
         "tag": "1.12.0",
         "publishedAt": 1690031666000,
         "summaryZh": "更新了界面和说明中的模型下载地址。用麦克风录音时，识别卡住并丢失音频的情况有所减少。",
-        "stars": 10721
+        "stars": 10722
       },
       "alternativesForKeywords": [
         "whisper",
@@ -502,7 +503,8 @@
       "latestSnapshot": {
         "tag": "v4.0.61",
         "publishedAt": 1798038891000,
-        "summaryZh": "Claude Code 的四个模型档位现在可以分别选择模型，后台小任务也能使用更合适的模型。修复部分服务商导致 Codex 无法调用工具的问题，并改善 Antigravity 账号切换和 Windows 更新稳定性。"
+        "summaryZh": "Claude Code 的四个模型档位现在可以分别选择模型，后台小任务也能使用更合适的模型。修复部分服务商导致 Codex 无法调用工具的问题，并改善 Antigravity 账号切换和 Windows 更新稳定性。",
+        "stars": 163846
       }
     },
     {
@@ -538,7 +540,7 @@
         "tag": "4.6.0",
         "publishedAt": 1796057296000,
         "summaryZh": "预览字体时能更自然地跟随深色主题。也能预览 WOFF2 图标字体了。",
-        "stars": 26445
+        "stars": 26479
       }
     },
     {
@@ -573,7 +575,7 @@
         "tag": "v2.1.4",
         "publishedAt": 1789902681000,
         "summaryZh": "修正了部分电脑上读不到 Firefox 书签的问题。日志里无关紧要的提示也更少了。",
-        "stars": 16418
+        "stars": 16439
       },
       "alternativesForKeywords": [
         "launcher",
@@ -610,10 +612,10 @@
         "smartScreenTip": true
       },
       "latestSnapshot": {
-        "tag": "v33.0.6",
-        "publishedAt": 1797804056000,
-        "summaryZh": "打开没有响应的网络共享配置时，应用不再一直卡住。微软商店版补齐了程序和组件的签名，可避免部分 Windows 规则拦截它们。",
-        "stars": 64576
+        "tag": "v33.0.9",
+        "publishedAt": 1798101465000,
+        "summaryZh": "导出的 PDF 标题现在能与文件名一致，并移除了可能直接把图片保存到下载文件夹的右键选项。精简了安装包内部文件，使下载体积略有减小。",
+        "stars": 64604
       },
       "alternativesForKeywords": [
         "diagram",
@@ -653,7 +655,7 @@
         "tag": "v22.5.0",
         "publishedAt": 1795717667000,
         "summaryZh": "截图识字时可以保留原来的段落。开启历史文字搜索后，输入图中的字就能找回截图。",
-        "stars": 42583
+        "stars": 42655
       },
       "homepage": "https://getsharex.com/",
       "alternativesForKeywords": [
@@ -696,7 +698,7 @@
         "tag": "2.43.2",
         "publishedAt": 1785261168000,
         "summaryZh": "修复了搭配新版 FFmpeg 导入和导出视频时的问题。还处理了可能导致内存占用不断增加的情况。",
-        "stars": 28106
+        "stars": 28116
       },
       "alternativesForKeywords": [
         "gif-recorder"
@@ -735,7 +737,7 @@
         "tag": "1.12.0",
         "publishedAt": 1797793339000,
         "summaryZh": "新增了去除爆音、降低底噪和增强对白等音频滤镜。修复了部分音轨与画面不同步，以及输出 MOV 时字幕重叠的问题。",
-        "stars": 25505
+        "stars": 25540
       },
       "homepage": "https://handbrake.fr/",
       "alternativesForKeywords": [
@@ -776,7 +778,7 @@
         "tag": "2.8.7",
         "publishedAt": 1797546906000,
         "summaryZh": "更新了视频解码和画面显示组件。读取媒体文件信息的组件也一并升级。",
-        "stars": 16473
+        "stars": 16492
       }
     },
     {
@@ -813,7 +815,7 @@
         "tag": "33.0.3",
         "publishedAt": 1795313195000,
         "summaryZh": "修复了上一版在部分老款处理器上崩溃的问题。使用这些处理器的 Windows 用户会直接受益。",
-        "stars": 81481
+        "stars": 81633
       },
       "homepage": "https://obsproject.com/",
       "alternativesForKeywords": [
@@ -854,7 +856,7 @@
         "tag": "v1.19.1",
         "publishedAt": 1797081729000,
         "summaryZh": "向收藏设备发送文件时会核对已保存的设备身份。一次导入很多文件时也会显示加载提示。",
-        "stars": 105656
+        "stars": 106115
       },
       "homepage": "https://localsend.org/",
       "alternativesForKeywords": [
@@ -896,7 +898,7 @@
         "tag": "v2.0.0",
         "publishedAt": 1795649908000,
         "summaryZh": "新增 FTP 等下载方式。还可以按文件后缀把下载内容自动分到不同文件夹。",
-        "stars": 30344
+        "stars": 30462
       },
       "alternativesForKeywords": [
         "downloader",
@@ -934,7 +936,8 @@
       "latestSnapshot": {
         "tag": "v2.7.2",
         "publishedAt": 1797997686000,
-        "summaryZh": "修复重启后下载历史中出现重复记录的问题，删除失败任务时也能正确清理暂停的传输。插件会读取已保存的设置，手机网页端的操作体验有所改善。"
+        "summaryZh": "修复重启后下载历史中出现重复记录的问题，删除失败任务时也能正确清理暂停的传输。插件会读取已保存的设置，手机网页端的操作体验有所改善。",
+        "stars": 60082
       }
     },
     {
@@ -970,7 +973,7 @@
         "tag": "11.5.0",
         "publishedAt": 1796458464000,
         "summaryZh": "侧栏里的书签、文件系统和历史记录可以分开隐藏。只保留常用入口，找文件更方便。",
-        "stars": 8318
+        "stars": 8330
       },
       "alternativesForKeywords": [
         "archiver",
@@ -1010,7 +1013,7 @@
         "tag": "v2.2.0",
         "publishedAt": 1796725053000,
         "summaryZh": "修复了同步设备之间的数据隔离问题。此前受信任设备可能读到原本发往其他文件夹的部分数据。",
-        "stars": 92030
+        "stars": 92100
       },
       "alternativesForKeywords": [
         "file-sync"
@@ -1048,7 +1051,7 @@
         "tag": "v0.103.3551",
         "publishedAt": 1797926478000,
         "summaryZh": "启动时只加载已启用的工具，减少卡顿和崩溃，同时新增快捷托盘菜单、性能监控面板和以 JPG 格式粘贴图片功能。无界鼠标连接的多台电脑需要升级到相同版本。",
-        "stars": 142772
+        "stars": 142915
       },
       "alternativesForKeywords": [
         "fancyzones",
@@ -1232,9 +1235,9 @@
         "smartScreenTip": true
       },
       "latestSnapshot": {
-        "tag": "v0.85.2",
-        "publishedAt": 1797531185000,
-        "summaryZh": "新增保留上游域名解析服务器顺序的选项。需要优先使用特定服务器时可以由管理员设置。"
+        "tag": "v0.86.0",
+        "publishedAt": 1798108753000,
+        "summaryZh": "新增独立的网络出口管理能力，可通过访问策略指定哪些设备允许使用出口，并支持备用出口。企业设备可以通过管理策略自动登记，Windows 的域名解析注册问题也已修复。"
       }
     },
     {
@@ -1335,9 +1338,9 @@
         "smartScreenTip": true
       },
       "latestSnapshot": {
-        "tag": "v3.9.0",
-        "publishedAt": 1796871168000,
-        "summaryZh": "文档历史可以对比上一版的改动。旧闪卡会自动迁移并保留学习进度，多台设备要一起升级。"
+        "tag": "v3.9.1",
+        "publishedAt": 1798131338000,
+        "summaryZh": "新增数据库图表，支持批量导入 Anki 卡包并改进多行闪卡编辑。优化启动、同步和大文档处理速度，修复多设备间重复上传文件的问题。"
       },
       "alternativesForKeywords": [
         "knowledge-base",
@@ -2019,6 +2022,105 @@
         "tag": "v9.21.0",
         "publishedAt": 1797570490000,
         "summaryZh": "新增 Windows ARM64 原生版本，并改善书籍编辑后的阅读标注定位和批量修改书籍信息功能。修复多项安全问题，并提高图片格式转换和朗读的稳定性。"
+      }
+    },
+    {
+      "id": "freecad",
+      "repository": "FreeCAD/FreeCAD",
+      "name": "FreeCAD 三维建模",
+      "tagline": "免费设计三维模型和机械零件",
+      "summary": "免费开源的三维设计软件，适合制作参数化零件、装配体和工程图。功能丰富，需要花些时间学习建模和约束操作。",
+      "category": "productivity",
+      "tags": [
+        "三维建模",
+        "机械设计",
+        "工程图",
+        "参数化设计"
+      ],
+      "featured": false,
+      "beginnerBadges": [
+        "免费开源",
+        "支持中文"
+      ],
+      "gpuHint": "none",
+      "installStrategy": {
+        "preferredMode": "installer",
+        "assetPatterns": {
+          "installerX64": "FreeCAD_{version}-Windows-x86_64-installer.exe"
+        },
+        "smartScreenTip": true
+      },
+      "latestSnapshot": {
+        "tag": "26.3",
+        "publishedAt": 1796310472000,
+        "summaryZh": "新版支持同时编辑多个文档，大型模型的后台计算更流畅。新增质量和体积等属性计算工具，并改进零件设计、装配和草图等功能。"
+      }
+    },
+    {
+      "id": "autohotkey",
+      "repository": "AutoHotkey/AutoHotkey",
+      "name": "AutoHotkey 自动化",
+      "tagline": "自定义快捷键并自动执行重复操作",
+      "summary": "免费开源的 Windows 自动化工具，可以创建快捷键、文字替换和日常重复操作脚本。自定义复杂流程需要学习简单的脚本语法。",
+      "category": "system",
+      "tags": [
+        "快捷键",
+        "自动化",
+        "脚本",
+        "文字替换"
+      ],
+      "featured": false,
+      "beginnerBadges": [
+        "免费开源",
+        "需学习脚本"
+      ],
+      "gpuHint": "none",
+      "installStrategy": {
+        "preferredMode": "installer",
+        "assetPatterns": {
+          "installerX64": "AutoHotkey_{version}_setup.exe"
+        },
+        "smartScreenTip": true
+      },
+      "latestSnapshot": {
+        "tag": "v2.0.35",
+        "publishedAt": 1797658624000,
+        "summaryZh": "修复文件被占用时无法正确检查文件是否存在或读取属性的问题。还修复了在64位系统中进行特殊数值计算时可能出现的错误。"
+      }
+    },
+    {
+      "id": "dbeaver",
+      "repository": "dbeaver/dbeaver",
+      "name": "DBeaver 社区版",
+      "tagline": "可视化查询和管理多种数据库",
+      "summary": "免费开源的数据库管理工具，可连接多种常用数据库、编写查询并查看表结构和数据。适合学习数据库及日常开发，连接远程数据库时需要合法访问权限。",
+      "category": "dev",
+      "tags": [
+        "数据库",
+        "SQL",
+        "数据管理",
+        "开发工具"
+      ],
+      "featured": false,
+      "beginnerBadges": [
+        "免费开源",
+        "支持中文"
+      ],
+      "gpuHint": "none",
+      "installStrategy": {
+        "preferredMode": "installer",
+        "assetPatterns": {
+          "installerX64": "dbeaver-ce-{version}-windows-x86_64.exe",
+          "installerArm64": "dbeaver-ce-{version}-windows-aarch64.exe",
+          "portableX64": "dbeaver-ce-{version}-windows-x86_64.zip",
+          "portableArm64": "dbeaver-ce-{version}-windows-aarch64.zip"
+        },
+        "smartScreenTip": true
+      },
+      "latestSnapshot": {
+        "tag": "26.3.1",
+        "publishedAt": 1797792341000,
+        "summaryZh": "打开可能超出内存的大型查询文件时会提前提示，修复了超长脚本容易导致编辑器卡住的问题。查询统计和警告可在独立面板查看，导出 Excel 文件也不再需要额外安装 Office 扩展。"
       }
     }
   ]
