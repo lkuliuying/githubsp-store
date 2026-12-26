@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": 1798168889312,
+  "generatedAt": 1798253498650,
   "sourceRepo": "lkuliuying/githubsp-store",
   "categories": [
     {
@@ -143,10 +143,9 @@
         "smartScreenTip": true
       },
       "latestSnapshot": {
-        "tag": "v2.2.11",
-        "publishedAt": 1797986215000,
-        "summaryZh": "现在可逐项管理助手工具与自动审批权限，用量统计也支持按助手查看和导出。增加多种模型，并修复聊天快捷键失效、长对话压缩及任务记录显示问题。",
-        "stars": 54794
+        "tag": "v2.2.12",
+        "publishedAt": 1798202924000,
+        "summaryZh": "本地模型库重新设计，可按电脑硬件推荐模型，下载支持断点续传。智能助手的进度展示更加清晰，并修复聊天中断、部分模型连接和本地模型运行问题。"
       },
       "homepage": "https://www.cherry-ai.com/",
       "alternativesForKeywords": [
@@ -501,10 +500,9 @@
         "smartScreenTip": true
       },
       "latestSnapshot": {
-        "tag": "v4.0.61",
-        "publishedAt": 1798038891000,
-        "summaryZh": "Claude Code 的四个模型档位现在可以分别选择模型，后台小任务也能使用更合适的模型。修复部分服务商导致 Codex 无法调用工具的问题，并改善 Antigravity 账号切换和 Windows 更新稳定性。",
-        "stars": 163846
+        "tag": "v4.0.62",
+        "publishedAt": 1798215296000,
+        "summaryZh": "修复 Codex 会话迁移后新对话可能丢失、旧模型不可用导致会话卡住的问题。编辑供应商时会更好地保留已选模型及推理设置，并改善用量统计。"
       }
     },
     {
@@ -2121,6 +2119,105 @@
         "tag": "26.3.1",
         "publishedAt": 1797792341000,
         "summaryZh": "打开可能超出内存的大型查询文件时会提前提示，修复了超长脚本容易导致编辑器卡住的问题。查询统计和警告可在独立面板查看，导出 Excel 文件也不再需要额外安装 Office 扩展。"
+      }
+    },
+    {
+      "id": "zed",
+      "repository": "zed-industries/zed",
+      "name": "Zed AI 代码编辑器",
+      "tagline": "轻量代码编辑器与智能编程助手",
+      "summary": "开源代码编辑器，支持代码补全、终端和团队协作。在支持的电脑上可使用智能编程助手，部分在线模型和服务可能收费。",
+      "category": "dev",
+      "tags": [
+        "代码编辑",
+        "AI编程",
+        "代码补全",
+        "终端"
+      ],
+      "featured": false,
+      "beginnerBadges": [
+        "免费开源",
+        "AI服务可能收费"
+      ],
+      "gpuHint": "optional_gpu",
+      "installStrategy": {
+        "preferredMode": "installer",
+        "assetPatterns": {
+          "installerX64": "Zed-x86_64.exe",
+          "installerArm64": "Zed-aarch64.exe"
+        },
+        "smartScreenTip": true
+      },
+      "latestSnapshot": {
+        "tag": "v1.33.0",
+        "publishedAt": 1797443382000,
+        "summaryZh": "终端输出或选中文字可以直接在编辑器标签页打开，Markdown 预览支持更多流程图类型。改善大文件编辑和智能助手的稳定性，修复 Windows 窗口关闭错误。"
+      }
+    },
+    {
+      "id": "sunshine",
+      "repository": "SunshineStream/Sunshine",
+      "name": "Sunshine 游戏串流主机",
+      "tagline": "将电脑游戏画面串流到其他设备",
+      "summary": "免费开源的游戏串流主机，配合 Moonlight 客户端可在其他设备远程游玩自己的电脑游戏。使用体验取决于网络、视频编码设备及驱动，初次配置需要一定时间。",
+      "category": "network",
+      "tags": [
+        "游戏串流",
+        "远程桌面",
+        "Moonlight",
+        "局域网"
+      ],
+      "featured": false,
+      "beginnerBadges": [
+        "免费开源",
+        "需客户端"
+      ],
+      "gpuHint": "optional_gpu",
+      "installStrategy": {
+        "preferredMode": "installer",
+        "assetPatterns": {
+          "installerX64": "Sunshine-Windows-AMD64-installer.msi",
+          "installerArm64": "Sunshine-Windows-ARM64-installer.msi"
+        },
+        "smartScreenTip": true
+      },
+      "latestSnapshot": {
+        "tag": "v2026.914.233613",
+        "publishedAt": 1789435037000,
+        "summaryZh": "新增 Windows 虚拟手柄驱动选择，并修复部分视频编码和网络绑定问题。已有虚拟手柄驱动用户需要按发布说明升级驱动，Linux 版本还包含重要安全修复。"
+      }
+    },
+    {
+      "id": "windows-terminal",
+      "repository": "microsoft/terminal",
+      "name": "Windows Terminal",
+      "tagline": "标签页式终端与命令行工具",
+      "summary": "微软免费开源的终端工具，支持多个标签页、分屏及自定义外观。可在 Windows 使用 PowerShell 等命令行环境，压缩包版本需要手动更新。",
+      "category": "dev",
+      "tags": [
+        "终端",
+        "命令行",
+        "PowerShell",
+        "分屏"
+      ],
+      "featured": false,
+      "beginnerBadges": [
+        "免费开源",
+        "免安装压缩包"
+      ],
+      "gpuHint": "none",
+      "installStrategy": {
+        "preferredMode": "portable_zip",
+        "assetPatterns": {
+          "portableX64": "Microsoft.WindowsTerminal_{version}_x64.zip",
+          "portableArm64": "Microsoft.WindowsTerminal_{version}_arm64.zip"
+        },
+        "smartScreenTip": true
+      },
+      "latestSnapshot": {
+        "tag": "v1.25.3551.0",
+        "publishedAt": 1797962418000,
+        "summaryZh": "修复部分电脑因处理器指令兼容问题而无法正常使用的情况，以及控制台崩溃和设置页面异常。改善链接悬停识别和终端响应性能。"
       }
     }
   ]
