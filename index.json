@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": 1798253498650,
+  "generatedAt": 1798341516777,
   "sourceRepo": "lkuliuying/githubsp-store",
   "categories": [
     {
@@ -89,7 +89,8 @@
         "picview",
         "subtitle-edit",
         "audacity",
-        "shotcut"
+        "shotcut",
+        "openshot"
       ]
     },
     {
@@ -105,7 +106,8 @@
         "drawio",
         "pdf-arranger",
         "windirstat",
-        "autohotkey"
+        "autohotkey",
+        "xournalpp"
       ]
     }
   ],
@@ -145,7 +147,8 @@
       "latestSnapshot": {
         "tag": "v2.2.12",
         "publishedAt": 1798202924000,
-        "summaryZh": "本地模型库重新设计，可按电脑硬件推荐模型，下载支持断点续传。智能助手的进度展示更加清晰，并修复聊天中断、部分模型连接和本地模型运行问题。"
+        "summaryZh": "本地模型库重新设计，可按电脑硬件推荐模型，下载支持断点续传。智能助手的进度展示更加清晰，并修复聊天中断、部分模型连接和本地模型运行问题。",
+        "stars": 54835
       },
       "homepage": "https://www.cherry-ai.com/",
       "alternativesForKeywords": [
@@ -186,7 +189,7 @@
         "tag": "v0.8.8",
         "publishedAt": 1793158314000,
         "summaryZh": "这次更新修补了安全问题。开启本机接口时，可以指定允许访问的主机。",
-        "stars": 46864
+        "stars": 46915
       },
       "homepage": "https://jan.ai/",
       "alternativesForKeywords": [
@@ -226,7 +229,7 @@
         "tag": "v0.40.26",
         "publishedAt": 1798087417000,
         "summaryZh": "提高 Muse Glimmer 系列模型调用工具的可靠性，并加快兼容 OpenAI 接口的长文本流式回复。修复历史工具调用参数为空时可能报错的问题。",
-        "stars": 191303
+        "stars": 191534
       },
       "homepage": "https://ollama.com/",
       "alternativesForKeywords": [
@@ -267,7 +270,7 @@
         "tag": "v0.10.3",
         "publishedAt": 1796658757000,
         "summaryZh": "加入了 Cohere 2.0 模型。修复了程序首次启动时可能忽略远程控制参数的问题。",
-        "stars": 43795
+        "stars": 43992
       },
       "alternativesForKeywords": [
         "dictation",
@@ -306,7 +309,7 @@
         "tag": "v2.15.0",
         "publishedAt": 1735134274000,
         "summaryZh": "新增高保真放大模型，界面也支持中文等多种语言。新版安装包修正了高保真模型无法工作的问题。",
-        "stars": 54859
+        "stars": 54995
       },
       "homepage": "https://upscayl.org/",
       "alternativesForKeywords": [
@@ -347,7 +350,7 @@
         "tag": "3.0.7",
         "publishedAt": 1746839641000,
         "summaryZh": "这次主要更新了 Mac 版的签名和截图功能。发布说明没有列出 Windows 专属变化。",
-        "stars": 19269
+        "stars": 19268
       },
       "alternativesForKeywords": [
         "ocr",
@@ -386,7 +389,7 @@
         "tag": "v12.1.0",
         "publishedAt": 1771852172000,
         "summaryZh": "增加了 DeepL、腾讯云等翻译选项，也能查更多词典。代理开关设置错误的问题已修复。",
-        "stars": 18167
+        "stars": 18166
       }
     },
     {
@@ -421,7 +424,7 @@
         "tag": "v3.10.0",
         "publishedAt": 1740444099000,
         "summaryZh": "添加模型时，在线服务现在有单独的入口。配置 Groq、OpenAI 和 Mistral 更方便了。",
-        "stars": 77335
+        "stars": 77341
       },
       "alternativesForKeywords": [
         "rag",
@@ -500,9 +503,10 @@
         "smartScreenTip": true
       },
       "latestSnapshot": {
-        "tag": "v4.0.62",
-        "publishedAt": 1798215296000,
-        "summaryZh": "修复 Codex 会话迁移后新对话可能丢失、旧模型不可用导致会话卡住的问题。编辑供应商时会更好地保留已选模型及推理设置，并改善用量统计。"
+        "tag": "v4.0.63",
+        "publishedAt": 1798296700000,
+        "summaryZh": "修复 Codex 对话中途调整推理强度不生效、切换模型后续聊报错的问题。改善 Windows 更新后的工具识别，并加快技能更新检查。",
+        "stars": 164278
       }
     },
     {
@@ -538,7 +542,7 @@
         "tag": "4.6.0",
         "publishedAt": 1796057296000,
         "summaryZh": "预览字体时能更自然地跟随深色主题。也能预览 WOFF2 图标字体了。",
-        "stars": 26479
+        "stars": 26503
       }
     },
     {
@@ -573,7 +577,7 @@
         "tag": "v2.1.4",
         "publishedAt": 1789902681000,
         "summaryZh": "修正了部分电脑上读不到 Firefox 书签的问题。日志里无关紧要的提示也更少了。",
-        "stars": 16439
+        "stars": 16453
       },
       "alternativesForKeywords": [
         "launcher",
@@ -613,7 +617,7 @@
         "tag": "v33.0.9",
         "publishedAt": 1798101465000,
         "summaryZh": "导出的 PDF 标题现在能与文件名一致，并移除了可能直接把图片保存到下载文件夹的右键选项。精简了安装包内部文件，使下载体积略有减小。",
-        "stars": 64604
+        "stars": 64628
       },
       "alternativesForKeywords": [
         "diagram",
@@ -653,7 +657,7 @@
         "tag": "v22.5.0",
         "publishedAt": 1795717667000,
         "summaryZh": "截图识字时可以保留原来的段落。开启历史文字搜索后，输入图中的字就能找回截图。",
-        "stars": 42655
+        "stars": 42716
       },
       "homepage": "https://getsharex.com/",
       "alternativesForKeywords": [
@@ -696,7 +700,7 @@
         "tag": "2.43.2",
         "publishedAt": 1785261168000,
         "summaryZh": "修复了搭配新版 FFmpeg 导入和导出视频时的问题。还处理了可能导致内存占用不断增加的情况。",
-        "stars": 28116
+        "stars": 28125
       },
       "alternativesForKeywords": [
         "gif-recorder"
@@ -735,7 +739,7 @@
         "tag": "1.12.0",
         "publishedAt": 1797793339000,
         "summaryZh": "新增了去除爆音、降低底噪和增强对白等音频滤镜。修复了部分音轨与画面不同步，以及输出 MOV 时字幕重叠的问题。",
-        "stars": 25540
+        "stars": 25579
       },
       "homepage": "https://handbrake.fr/",
       "alternativesForKeywords": [
@@ -776,7 +780,7 @@
         "tag": "2.8.7",
         "publishedAt": 1797546906000,
         "summaryZh": "更新了视频解码和画面显示组件。读取媒体文件信息的组件也一并升级。",
-        "stars": 16492
+        "stars": 16507
       }
     },
     {
@@ -813,7 +817,7 @@
         "tag": "33.0.3",
         "publishedAt": 1795313195000,
         "summaryZh": "修复了上一版在部分老款处理器上崩溃的问题。使用这些处理器的 Windows 用户会直接受益。",
-        "stars": 81633
+        "stars": 81781
       },
       "homepage": "https://obsproject.com/",
       "alternativesForKeywords": [
@@ -854,7 +858,7 @@
         "tag": "v1.19.1",
         "publishedAt": 1797081729000,
         "summaryZh": "向收藏设备发送文件时会核对已保存的设备身份。一次导入很多文件时也会显示加载提示。",
-        "stars": 106115
+        "stars": 106550
       },
       "homepage": "https://localsend.org/",
       "alternativesForKeywords": [
@@ -896,7 +900,7 @@
         "tag": "v2.0.0",
         "publishedAt": 1795649908000,
         "summaryZh": "新增 FTP 等下载方式。还可以按文件后缀把下载内容自动分到不同文件夹。",
-        "stars": 30462
+        "stars": 30540
       },
       "alternativesForKeywords": [
         "downloader",
@@ -935,7 +939,7 @@
         "tag": "v2.7.2",
         "publishedAt": 1797997686000,
         "summaryZh": "修复重启后下载历史中出现重复记录的问题，删除失败任务时也能正确清理暂停的传输。插件会读取已保存的设置，手机网页端的操作体验有所改善。",
-        "stars": 60082
+        "stars": 60142
       }
     },
     {
@@ -971,7 +975,7 @@
         "tag": "11.5.0",
         "publishedAt": 1796458464000,
         "summaryZh": "侧栏里的书签、文件系统和历史记录可以分开隐藏。只保留常用入口，找文件更方便。",
-        "stars": 8330
+        "stars": 8348
       },
       "alternativesForKeywords": [
         "archiver",
@@ -1011,7 +1015,7 @@
         "tag": "v2.2.0",
         "publishedAt": 1796725053000,
         "summaryZh": "修复了同步设备之间的数据隔离问题。此前受信任设备可能读到原本发往其他文件夹的部分数据。",
-        "stars": 92100
+        "stars": 92203
       },
       "alternativesForKeywords": [
         "file-sync"
@@ -1049,7 +1053,7 @@
         "tag": "v0.103.3551",
         "publishedAt": 1797926478000,
         "summaryZh": "启动时只加载已启用的工具，减少卡顿和崩溃，同时新增快捷托盘菜单、性能监控面板和以 JPG 格式粘贴图片功能。无界鼠标连接的多台电脑需要升级到相同版本。",
-        "stars": 142915
+        "stars": 143060
       },
       "alternativesForKeywords": [
         "fancyzones",
@@ -1087,7 +1091,7 @@
         "tag": "v4.16",
         "publishedAt": 1794920566000,
         "summaryZh": "绕开了部分主板固件读取 NTFS 时的问题。更多电脑能在启动时正常校验安装介质。",
-        "stars": 38788
+        "stars": 38834
       },
       "homepage": "https://rufus.ie/",
       "alternativesForKeywords": [
@@ -1126,7 +1130,7 @@
         "tag": "v2027.1.0",
         "publishedAt": 1796846276000,
         "summaryZh": "新增 Microsoft Store 和 Python 工具管理等来源。软件更新被占用阻止时，可以看到是哪个程序在占用。",
-        "stars": 27933
+        "stars": 28028
       }
     },
     {
@@ -1161,7 +1165,7 @@
         "tag": "v6.0.6",
         "publishedAt": 1792629843000,
         "summaryZh": "清理速度有所提升，新增针对 Helium 和 Docker 的清理项目。Chrome 等浏览器可清理的内容也更多了。",
-        "stars": 7858
+        "stars": 7902
       }
     },
     {
@@ -1196,7 +1200,8 @@
       "latestSnapshot": {
         "tag": "1.5.5",
         "publishedAt": 1796730002000,
-        "summaryZh": "修正了 Windows 剪贴板仅传文件的设置。切换远程连接时，下拉菜单里能看到会话名称。"
+        "summaryZh": "修正了 Windows 剪贴板仅传文件的设置。切换远程连接时，下拉菜单里能看到会话名称。",
+        "stars": 137776
       },
       "homepage": "https://rustdesk.com/",
       "alternativesForKeywords": [
@@ -1235,7 +1240,8 @@
       "latestSnapshot": {
         "tag": "v0.86.0",
         "publishedAt": 1798108753000,
-        "summaryZh": "新增独立的网络出口管理能力，可通过访问策略指定哪些设备允许使用出口，并支持备用出口。企业设备可以通过管理策略自动登记，Windows 的域名解析注册问题也已修复。"
+        "summaryZh": "新增独立的网络出口管理能力，可通过访问策略指定哪些设备允许使用出口，并支持备用出口。企业设备可以通过管理策略自动登记，Windows 的域名解析注册问题也已修复。",
+        "stars": 32179
       }
     },
     {
@@ -1269,7 +1275,8 @@
       "latestSnapshot": {
         "tag": "v2.6.0",
         "publishedAt": 1797328984000,
-        "summaryZh": "修复了连续编辑规则时条目重复或错位的问题。切换订阅后立刻离开页面，最后的选择也能正确生效。"
+        "summaryZh": "修复了连续编辑规则时条目重复或错位的问题。切换订阅后立刻离开页面，最后的选择也能正确生效。",
+        "stars": 167866
       }
     },
     {
@@ -2218,6 +2225,107 @@
         "tag": "v1.25.3551.0",
         "publishedAt": 1797962418000,
         "summaryZh": "修复部分电脑因处理器指令兼容问题而无法正常使用的情况，以及控制台崩溃和设置页面异常。改善链接悬停识别和终端响应性能。"
+      }
+    },
+    {
+      "id": "moonlight",
+      "repository": "moonlight-stream/moonlight-qt",
+      "name": "Moonlight 游戏串流客户端",
+      "tagline": "用另一台电脑接收主机的游戏画面",
+      "summary": "免费开源的游戏串流客户端，可连接运行 Sunshine 的主机，在另一台电脑上游玩自己的游戏。需先与主机配对，画质和延迟取决于两端硬件及网络质量。",
+      "category": "network",
+      "tags": [
+        "游戏串流",
+        "远程游玩",
+        "Sunshine",
+        "手柄"
+      ],
+      "featured": false,
+      "beginnerBadges": [
+        "免费开源",
+        "便携免安装",
+        "需串流主机"
+      ],
+      "gpuHint": "optional_gpu",
+      "installStrategy": {
+        "preferredMode": "portable_zip",
+        "assetPatterns": {
+          "portableX64": "MoonlightPortable-x64-{version}.zip",
+          "portableArm64": "MoonlightPortable-arm64-{version}.zip"
+        },
+        "smartScreenTip": true
+      },
+      "latestSnapshot": {
+        "tag": "v6.2.0",
+        "publishedAt": 1791074688000,
+        "summaryZh": "新安装默认使用 1080p 串流，手动设置的码率不再因调整分辨率或帧率而重置。改善 Windows 渲染性能，并修复恶意主机可能导致客户端崩溃的安全问题。"
+      }
+    },
+    {
+      "id": "openshot",
+      "repository": "OpenShot/openshot-qt",
+      "name": "OpenShot 视频编辑器",
+      "tagline": "剪辑视频并制作字幕和转场",
+      "summary": "免费开源的视频编辑器，支持多轨剪辑、字幕、转场及音视频效果。日常剪辑容易上手，复杂处理速度取决于电脑配置。",
+      "category": "media",
+      "tags": [
+        "视频剪辑",
+        "字幕",
+        "转场",
+        "多轨编辑"
+      ],
+      "featured": false,
+      "beginnerBadges": [
+        "免费开源",
+        "中文界面"
+      ],
+      "gpuHint": "optional_gpu",
+      "installStrategy": {
+        "preferredMode": "installer",
+        "assetPatterns": {
+          "installerX64": "OpenShot-{version}-x86_64.exe"
+        },
+        "smartScreenTip": true
+      },
+      "latestSnapshot": {
+        "tag": "v4.3.0",
+        "publishedAt": 1796684876000,
+        "summaryZh": "新版支持显卡加速预览和部分视频效果，并增加画面变形与音高调整功能。改善时间线上拖动素材时的流畅度，还增加了损坏项目的修复工具。"
+      }
+    },
+    {
+      "id": "xournalpp",
+      "repository": "xournalpp/xournalpp",
+      "name": "Xournal++ 手写笔记",
+      "tagline": "在 PDF 和电子笔记上自由书写",
+      "summary": "免费开源的手写笔记工具，可在 PDF 上批注、绘制图形或记录课堂笔记。支持手写笔和普通鼠标，适合学习、会议和文档标记。",
+      "category": "notes",
+      "tags": [
+        "手写笔记",
+        "PDF批注",
+        "电子笔记",
+        "绘图"
+      ],
+      "featured": false,
+      "beginnerBadges": [
+        "免费开源",
+        "中文界面"
+      ],
+      "gpuHint": "none",
+      "installStrategy": {
+        "preferredMode": "installer",
+        "assetPatterns": {
+          "installerX64": "xournalpp-{version}-windows-setup-AMD64.exe",
+          "installerArm64": "xournalpp-{version}-windows-setup-ARM64.exe",
+          "portableX64": "xournalpp-{version}-windows-portable-AMD64.zip",
+          "portableArm64": "xournalpp-{version}-windows-portable-ARM64.zip"
+        },
+        "smartScreenTip": true
+      },
+      "latestSnapshot": {
+        "tag": "v1.3.8",
+        "publishedAt": 1790403833000,
+        "summaryZh": "修复部分 PDF 在导出时出现的问题，以及语言设置异常导致的崩溃。解决内存泄漏和部分文件信息读取错误，并更新界面翻译。"
       }
     }
   ]
