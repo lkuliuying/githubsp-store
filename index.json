@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": 1798341516777,
+  "generatedAt": 1798428501479,
   "sourceRepo": "lkuliuying/githubsp-store",
   "categories": [
     {
@@ -107,7 +107,9 @@
         "pdf-arranger",
         "windirstat",
         "autohotkey",
-        "xournalpp"
+        "xournalpp",
+        "copyq",
+        "qownnotes"
       ]
     }
   ],
@@ -503,10 +505,9 @@
         "smartScreenTip": true
       },
       "latestSnapshot": {
-        "tag": "v4.0.63",
-        "publishedAt": 1798296700000,
-        "summaryZh": "修复 Codex 对话中途调整推理强度不生效、切换模型后续聊报错的问题。改善 Windows 更新后的工具识别，并加快技能更新检查。",
-        "stars": 164278
+        "tag": "v4.0.64",
+        "publishedAt": 1798384922000,
+        "summaryZh": "现在可以按需停用不用的应用及功能，新增 Step Code，并修复 Codex 账号串号和重启后首条请求报错。此版升级数据库，旧版无法直接打开新版数据库，升级前应确认备份成功。"
       }
     },
     {
@@ -2326,6 +2327,103 @@
         "tag": "v1.3.8",
         "publishedAt": 1790403833000,
         "summaryZh": "修复部分 PDF 在导出时出现的问题，以及语言设置异常导致的崩溃。解决内存泄漏和部分文件信息读取错误，并更新界面翻译。"
+      }
+    },
+    {
+      "id": "copyq",
+      "repository": "hluk/CopyQ",
+      "name": "CopyQ 剪贴板管理",
+      "tagline": "保存和整理复制过的文字及图片",
+      "summary": "免费开源的剪贴板管理工具，可搜索、整理和重复使用复制过的内容。支持快捷键与高级自动化设置，应注意不要长期保存密码等敏感信息。",
+      "category": "productivity",
+      "tags": [
+        "剪贴板",
+        "效率工具",
+        "快捷键",
+        "历史记录"
+      ],
+      "featured": false,
+      "beginnerBadges": [
+        "免费开源"
+      ],
+      "gpuHint": "none",
+      "installStrategy": {
+        "preferredMode": "installer",
+        "assetPatterns": {
+          "installerX64": "copyq-{version}-setup.exe",
+          "portableX64": "copyq-{version}.zip"
+        },
+        "smartScreenTip": true
+      },
+      "latestSnapshot": {
+        "tag": "v17.0.0",
+        "publishedAt": 1791305183000,
+        "summaryZh": "修复大量剪贴板分类时图标显示缓慢和部分窗口粘贴失败等问题。新版会迁移历史数据目录，旧版本无法直接读取迁移后的数据，建议升级前备份。"
+      }
+    },
+    {
+      "id": "antimicrox",
+      "repository": "antimicrox/antimicrox",
+      "name": "AntiMicroX 手柄映射",
+      "tagline": "将游戏手柄按键映射为键盘和鼠标",
+      "summary": "免费开源的图形化手柄映射工具，可以将手柄按键和摇杆转换成键盘或鼠标输入。适合原生不支持手柄的游戏及日常应用，需要按自己的习惯设置按键。",
+      "category": "system",
+      "tags": [
+        "手柄",
+        "按键映射",
+        "键盘",
+        "游戏工具"
+      ],
+      "featured": false,
+      "beginnerBadges": [
+        "免费开源",
+        "便携免安装"
+      ],
+      "gpuHint": "none",
+      "installStrategy": {
+        "preferredMode": "installer",
+        "assetPatterns": {
+          "installerX64": "antimicrox-{version}-Windows-AMD64.exe",
+          "portableX64": "antimicrox-{version}-PortableWindows-AMD64.zip"
+        },
+        "smartScreenTip": true
+      },
+      "latestSnapshot": {
+        "tag": "3.6.2",
+        "publishedAt": 1794586273000,
+        "summaryZh": "修复配置读取时可能发生的崩溃，以及数字键盘缺少小数点按键的问题。更新多种语言的界面翻译，包括繁体中文。"
+      }
+    },
+    {
+      "id": "qownnotes",
+      "repository": "pbek/QOwnNotes",
+      "name": "QOwnNotes Markdown 笔记",
+      "tagline": "用本地 Markdown 文件记录和整理笔记",
+      "summary": "免费开源的笔记编辑器，使用本地 Markdown 文件保存内容，支持任务管理、搜索和预览。可选配兼容的同步服务，纯本地使用无需额外付费。",
+      "category": "notes",
+      "tags": [
+        "Markdown",
+        "笔记",
+        "待办事项",
+        "本地文件"
+      ],
+      "featured": false,
+      "beginnerBadges": [
+        "免费开源"
+      ],
+      "gpuHint": "none",
+      "installStrategy": {
+        "preferredMode": "installer",
+        "assetPatterns": {
+          "installerX64": "QOwnNotes.msi",
+          "portableX64": "QOwnNotes.zip"
+        },
+        "smartScreenTip": true
+      },
+      "latestSnapshot": {
+        "tag": "v26.12.11",
+        "publishedAt": 1798296583000,
+        "summaryZh": "改进网页剪藏及富文本转 Markdown 的效果，保留代码缩进和链接。笔记预览与导出支持提示块样式，同时加强跨设备剪贴板传输的隐私保护。"
       }
     }
   ]
