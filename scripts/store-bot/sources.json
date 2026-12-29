@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": 1798428501479,
+  "generatedAt": 1798514287172,
   "sourceRepo": "lkuliuying/githubsp-store",
   "categories": [
     {
@@ -150,7 +150,7 @@
         "tag": "v2.2.12",
         "publishedAt": 1798202924000,
         "summaryZh": "本地模型库重新设计，可按电脑硬件推荐模型，下载支持断点续传。智能助手的进度展示更加清晰，并修复聊天中断、部分模型连接和本地模型运行问题。",
-        "stars": 54835
+        "stars": 54912
       },
       "homepage": "https://www.cherry-ai.com/",
       "alternativesForKeywords": [
@@ -191,7 +191,7 @@
         "tag": "v0.8.8",
         "publishedAt": 1793158314000,
         "summaryZh": "这次更新修补了安全问题。开启本机接口时，可以指定允许访问的主机。",
-        "stars": 46915
+        "stars": 46941
       },
       "homepage": "https://jan.ai/",
       "alternativesForKeywords": [
@@ -231,7 +231,7 @@
         "tag": "v0.40.26",
         "publishedAt": 1798087417000,
         "summaryZh": "提高 Muse Glimmer 系列模型调用工具的可靠性，并加快兼容 OpenAI 接口的长文本流式回复。修复历史工具调用参数为空时可能报错的问题。",
-        "stars": 191534
+        "stars": 191764
       },
       "homepage": "https://ollama.com/",
       "alternativesForKeywords": [
@@ -272,7 +272,7 @@
         "tag": "v0.10.3",
         "publishedAt": 1796658757000,
         "summaryZh": "加入了 Cohere 2.0 模型。修复了程序首次启动时可能忽略远程控制参数的问题。",
-        "stars": 43992
+        "stars": 44204
       },
       "alternativesForKeywords": [
         "dictation",
@@ -311,7 +311,7 @@
         "tag": "v2.15.0",
         "publishedAt": 1735134274000,
         "summaryZh": "新增高保真放大模型，界面也支持中文等多种语言。新版安装包修正了高保真模型无法工作的问题。",
-        "stars": 54995
+        "stars": 55158
       },
       "homepage": "https://upscayl.org/",
       "alternativesForKeywords": [
@@ -352,7 +352,7 @@
         "tag": "3.0.7",
         "publishedAt": 1746839641000,
         "summaryZh": "这次主要更新了 Mac 版的签名和截图功能。发布说明没有列出 Windows 专属变化。",
-        "stars": 19268
+        "stars": 19258
       },
       "alternativesForKeywords": [
         "ocr",
@@ -391,7 +391,7 @@
         "tag": "v12.1.0",
         "publishedAt": 1771852172000,
         "summaryZh": "增加了 DeepL、腾讯云等翻译选项，也能查更多词典。代理开关设置错误的问题已修复。",
-        "stars": 18166
+        "stars": 18165
       }
     },
     {
@@ -426,7 +426,7 @@
         "tag": "v3.10.0",
         "publishedAt": 1740444099000,
         "summaryZh": "添加模型时，在线服务现在有单独的入口。配置 Groq、OpenAI 和 Mistral 更方便了。",
-        "stars": 77341
+        "stars": 77335
       },
       "alternativesForKeywords": [
         "rag",
@@ -505,9 +505,9 @@
         "smartScreenTip": true
       },
       "latestSnapshot": {
-        "tag": "v4.0.64",
-        "publishedAt": 1798384922000,
-        "summaryZh": "现在可以按需停用不用的应用及功能，新增 Step Code，并修复 Codex 账号串号和重启后首条请求报错。此版升级数据库，旧版无法直接打开新版数据库，升级前应确认备份成功。"
+        "tag": "v4.0.65",
+        "publishedAt": 1798505235000,
+        "summaryZh": "新增 Grok Build 桌面端账号和用量管理，统计数据可导出，并修复 Claude 登录代理及 Codex 生图工具丢失等问题。启用桌面端第三方供应商同步前须注意，发布说明称请求及密钥会经过 Grok Build 服务端。"
       }
     },
     {
@@ -543,7 +543,7 @@
         "tag": "4.6.0",
         "publishedAt": 1796057296000,
         "summaryZh": "预览字体时能更自然地跟随深色主题。也能预览 WOFF2 图标字体了。",
-        "stars": 26503
+        "stars": 26534
       }
     },
     {
@@ -578,7 +578,7 @@
         "tag": "v2.1.4",
         "publishedAt": 1789902681000,
         "summaryZh": "修正了部分电脑上读不到 Firefox 书签的问题。日志里无关紧要的提示也更少了。",
-        "stars": 16453
+        "stars": 16487
       },
       "alternativesForKeywords": [
         "launcher",
@@ -618,7 +618,7 @@
         "tag": "v33.0.9",
         "publishedAt": 1798101465000,
         "summaryZh": "导出的 PDF 标题现在能与文件名一致，并移除了可能直接把图片保存到下载文件夹的右键选项。精简了安装包内部文件，使下载体积略有减小。",
-        "stars": 64628
+        "stars": 64654
       },
       "alternativesForKeywords": [
         "diagram",
@@ -658,7 +658,7 @@
         "tag": "v22.5.0",
         "publishedAt": 1795717667000,
         "summaryZh": "截图识字时可以保留原来的段落。开启历史文字搜索后，输入图中的字就能找回截图。",
-        "stars": 42716
+        "stars": 42797
       },
       "homepage": "https://getsharex.com/",
       "alternativesForKeywords": [
@@ -698,10 +698,9 @@
         "smartScreenTip": true
       },
       "latestSnapshot": {
-        "tag": "2.43.2",
-        "publishedAt": 1785261168000,
-        "summaryZh": "修复了搭配新版 FFmpeg 导入和导出视频时的问题。还处理了可能导致内存占用不断增加的情况。",
-        "stars": 28125
+        "tag": "2.43.3",
+        "publishedAt": 1798495997000,
+        "summaryZh": "帧列表可用鼠标滚轮浏览，修复取消导入视频时的崩溃和多显示器排列异常。改善动图和视频导出的帧延迟、色彩及格式兼容性。"
       },
       "alternativesForKeywords": [
         "gif-recorder"
@@ -740,7 +739,7 @@
         "tag": "1.12.0",
         "publishedAt": 1797793339000,
         "summaryZh": "新增了去除爆音、降低底噪和增强对白等音频滤镜。修复了部分音轨与画面不同步，以及输出 MOV 时字幕重叠的问题。",
-        "stars": 25579
+        "stars": 25629
       },
       "homepage": "https://handbrake.fr/",
       "alternativesForKeywords": [
@@ -781,7 +780,7 @@
         "tag": "2.8.7",
         "publishedAt": 1797546906000,
         "summaryZh": "更新了视频解码和画面显示组件。读取媒体文件信息的组件也一并升级。",
-        "stars": 16507
+        "stars": 16533
       }
     },
     {
@@ -818,7 +817,7 @@
         "tag": "33.0.3",
         "publishedAt": 1795313195000,
         "summaryZh": "修复了上一版在部分老款处理器上崩溃的问题。使用这些处理器的 Windows 用户会直接受益。",
-        "stars": 81781
+        "stars": 81915
       },
       "homepage": "https://obsproject.com/",
       "alternativesForKeywords": [
@@ -859,7 +858,7 @@
         "tag": "v1.19.1",
         "publishedAt": 1797081729000,
         "summaryZh": "向收藏设备发送文件时会核对已保存的设备身份。一次导入很多文件时也会显示加载提示。",
-        "stars": 106550
+        "stars": 107003
       },
       "homepage": "https://localsend.org/",
       "alternativesForKeywords": [
@@ -901,7 +900,7 @@
         "tag": "v2.0.0",
         "publishedAt": 1795649908000,
         "summaryZh": "新增 FTP 等下载方式。还可以按文件后缀把下载内容自动分到不同文件夹。",
-        "stars": 30540
+        "stars": 30620
       },
       "alternativesForKeywords": [
         "downloader",
@@ -940,7 +939,7 @@
         "tag": "v2.7.2",
         "publishedAt": 1797997686000,
         "summaryZh": "修复重启后下载历史中出现重复记录的问题，删除失败任务时也能正确清理暂停的传输。插件会读取已保存的设置，手机网页端的操作体验有所改善。",
-        "stars": 60142
+        "stars": 60233
       }
     },
     {
@@ -976,7 +975,7 @@
         "tag": "11.5.0",
         "publishedAt": 1796458464000,
         "summaryZh": "侧栏里的书签、文件系统和历史记录可以分开隐藏。只保留常用入口，找文件更方便。",
-        "stars": 8348
+        "stars": 8374
       },
       "alternativesForKeywords": [
         "archiver",
@@ -1016,7 +1015,7 @@
         "tag": "v2.2.0",
         "publishedAt": 1796725053000,
         "summaryZh": "修复了同步设备之间的数据隔离问题。此前受信任设备可能读到原本发往其他文件夹的部分数据。",
-        "stars": 92203
+        "stars": 92283
       },
       "alternativesForKeywords": [
         "file-sync"
@@ -1054,7 +1053,7 @@
         "tag": "v0.103.3551",
         "publishedAt": 1797926478000,
         "summaryZh": "启动时只加载已启用的工具，减少卡顿和崩溃，同时新增快捷托盘菜单、性能监控面板和以 JPG 格式粘贴图片功能。无界鼠标连接的多台电脑需要升级到相同版本。",
-        "stars": 143060
+        "stars": 143184
       },
       "alternativesForKeywords": [
         "fancyzones",
@@ -1092,7 +1091,7 @@
         "tag": "v4.16",
         "publishedAt": 1794920566000,
         "summaryZh": "绕开了部分主板固件读取 NTFS 时的问题。更多电脑能在启动时正常校验安装介质。",
-        "stars": 38834
+        "stars": 38871
       },
       "homepage": "https://rufus.ie/",
       "alternativesForKeywords": [
@@ -1131,7 +1130,7 @@
         "tag": "v2027.1.0",
         "publishedAt": 1796846276000,
         "summaryZh": "新增 Microsoft Store 和 Python 工具管理等来源。软件更新被占用阻止时，可以看到是哪个程序在占用。",
-        "stars": 28028
+        "stars": 28178
       }
     },
     {
@@ -1166,7 +1165,7 @@
         "tag": "v6.0.6",
         "publishedAt": 1792629843000,
         "summaryZh": "清理速度有所提升，新增针对 Helium 和 Docker 的清理项目。Chrome 等浏览器可清理的内容也更多了。",
-        "stars": 7902
+        "stars": 7921
       }
     },
     {
@@ -1202,7 +1201,7 @@
         "tag": "1.5.5",
         "publishedAt": 1796730002000,
         "summaryZh": "修正了 Windows 剪贴板仅传文件的设置。切换远程连接时，下拉菜单里能看到会话名称。",
-        "stars": 137776
+        "stars": 138221
       },
       "homepage": "https://rustdesk.com/",
       "alternativesForKeywords": [
@@ -1239,10 +1238,9 @@
         "smartScreenTip": true
       },
       "latestSnapshot": {
-        "tag": "v0.86.0",
-        "publishedAt": 1798108753000,
-        "summaryZh": "新增独立的网络出口管理能力，可通过访问策略指定哪些设备允许使用出口，并支持备用出口。企业设备可以通过管理策略自动登记，Windows 的域名解析注册问题也已修复。",
-        "stars": 32179
+        "tag": "v0.86.1",
+        "publishedAt": 1798447592000,
+        "summaryZh": "此次小版本主要调整 Linux 客户端发行流程中的安全策略相关发布配置。官方说明未列出 Windows 端新增功能或修复。"
       }
     },
     {
@@ -2424,6 +2422,105 @@
         "tag": "v26.12.11",
         "publishedAt": 1798296583000,
         "summaryZh": "改进网页剪藏及富文本转 Markdown 的效果，保留代码缩进和链接。笔记预览与导出支持提示块样式，同时加强跨设备剪贴板传输的隐私保护。"
+      }
+    },
+    {
+      "id": "rnote",
+      "repository": "flxzt/rnote",
+      "name": "Rnote 手写笔记",
+      "tagline": "用手写和绘图自由记录想法",
+      "summary": "免费开源的手写笔记工具，适合课堂笔记、草图和文档批注。支持数位笔和触屏，也可以使用鼠标，笔记保存在本地。",
+      "category": "notes",
+      "tags": [
+        "手写笔记",
+        "绘图",
+        "数位笔",
+        "批注"
+      ],
+      "featured": false,
+      "beginnerBadges": [
+        "免费开源"
+      ],
+      "gpuHint": "none",
+      "installStrategy": {
+        "preferredMode": "installer",
+        "assetPatterns": {
+          "installerX64": "rnote-win-installer-{version}-x86_64.exe"
+        },
+        "smartScreenTip": true
+      },
+      "latestSnapshot": {
+        "tag": "v0.14.2",
+        "publishedAt": 1777633636000,
+        "summaryZh": "修复半透明笔迹的显示效果，以及缩放后文档偏移和画面跳动的问题。改善触摸屏双指缩放操作。"
+      }
+    },
+    {
+      "id": "ferdium",
+      "repository": "ferdium/ferdium-app",
+      "name": "Ferdium 消息工作台",
+      "tagline": "在一个窗口集中使用常用网页服务",
+      "summary": "免费开源的多服务工作台，可以在一个窗口集中打开消息、邮箱和办公网页。软件本身免费，第三方服务仍需各自的账号，付费功能按原服务收费。",
+      "category": "productivity",
+      "tags": [
+        "消息聚合",
+        "办公",
+        "网页应用",
+        "效率工具"
+      ],
+      "featured": false,
+      "beginnerBadges": [
+        "免费开源",
+        "便携免安装"
+      ],
+      "gpuHint": "none",
+      "installStrategy": {
+        "preferredMode": "installer",
+        "assetPatterns": {
+          "installerX64": "Ferdium-win-AutoSetup-{version}-x64.exe",
+          "installerArm64": "Ferdium-win-AutoSetup-{version}-arm64.exe",
+          "portableX64": "Ferdium-win-Portable-{version}-x64.exe",
+          "portableArm64": "Ferdium-win-Portable-{version}-arm64.exe"
+        },
+        "smartScreenTip": true
+      },
+      "latestSnapshot": {
+        "tag": "v7.2.3",
+        "publishedAt": 1788798220000,
+        "summaryZh": "优化服务切换和界面布局，减少卡顿与不必要的设置写入。改善谷歌聊天的未读提示，并降低 Instagram 私信页面的处理器占用。"
+      }
+    },
+    {
+      "id": "notepad-next",
+      "repository": "dail8859/NotepadNext",
+      "name": "NotepadNext 文本编辑器",
+      "tagline": "轻便地编辑文本、配置和代码文件",
+      "summary": "免费开源的跨平台文本编辑器，支持语法高亮、多标签和查找替换。适合快速编辑配置和代码，便携版解压后即可使用。",
+      "category": "dev",
+      "tags": [
+        "文本编辑",
+        "代码",
+        "配置文件",
+        "语法高亮"
+      ],
+      "featured": false,
+      "beginnerBadges": [
+        "免费开源",
+        "便携免安装"
+      ],
+      "gpuHint": "none",
+      "installStrategy": {
+        "preferredMode": "portable_zip",
+        "assetPatterns": {
+          "portableX64": "NotepadNext-{version}-win64.zip",
+          "portableArm64": "NotepadNext-{version}-win64-arm64.zip"
+        },
+        "smartScreenTip": true
+      },
+      "latestSnapshot": {
+        "tag": "v0.15",
+        "publishedAt": 1790035938000,
+        "summaryZh": "新增分屏快捷键、批量关闭标签以及查找并标记行的功能。改进关键字自动补全，支持更多文本编码，并修复启动时读取会话文件失败导致的崩溃。"
       }
     }
   ]
