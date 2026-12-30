@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": 1798514287172,
+  "generatedAt": 1798598407261,
   "sourceRepo": "lkuliuying/githubsp-store",
   "categories": [
     {
@@ -698,9 +698,9 @@
         "smartScreenTip": true
       },
       "latestSnapshot": {
-        "tag": "2.43.3",
-        "publishedAt": 1798495997000,
-        "summaryZh": "帧列表可用鼠标滚轮浏览，修复取消导入视频时的崩溃和多显示器排列异常。改善动图和视频导出的帧延迟、色彩及格式兼容性。"
+        "tag": "2.43.4",
+        "publishedAt": 1798562053000,
+        "summaryZh": "这是一次紧急修复更新，解决安装版和便携可执行版因运行库问题导致的启动崩溃。受影响的用户可以更新到此版本。"
       },
       "alternativesForKeywords": [
         "gif-recorder"
@@ -814,10 +814,9 @@
         "smartScreenTip": true
       },
       "latestSnapshot": {
-        "tag": "33.0.3",
-        "publishedAt": 1795313195000,
-        "summaryZh": "修复了上一版在部分老款处理器上崩溃的问题。使用这些处理器的 Windows 用户会直接受益。",
-        "stars": 81915
+        "tag": "33.1.0",
+        "publishedAt": 1798585994000,
+        "summaryZh": "新增 VST3 音频滤镜和 Windows ASIO 音频设备支持，方便连接专业声卡。为减少崩溃，部分过旧插件不再加载，同时撤回可能造成音画不同步的改动。"
       },
       "homepage": "https://obsproject.com/",
       "alternativesForKeywords": [
@@ -1050,10 +1049,9 @@
         "smartScreenTip": true
       },
       "latestSnapshot": {
-        "tag": "v0.103.3551",
-        "publishedAt": 1797926478000,
-        "summaryZh": "启动时只加载已启用的工具，减少卡顿和崩溃，同时新增快捷托盘菜单、性能监控面板和以 JPG 格式粘贴图片功能。无界鼠标连接的多台电脑需要升级到相同版本。",
-        "stars": 143184
+        "tag": "v0.103.3622",
+        "publishedAt": 1798532811000,
+        "summaryZh": "修复无界鼠标在启动和移动时可能崩溃的问题，改善非英文 Windows 和链接目录下的剪贴板共享。显示器刷新率控制默认关闭，已明确开启的设置会保留。"
       },
       "alternativesForKeywords": [
         "fancyzones",
@@ -2087,9 +2085,9 @@
         "smartScreenTip": true
       },
       "latestSnapshot": {
-        "tag": "v2.0.35",
-        "publishedAt": 1797658624000,
-        "summaryZh": "修复文件被占用时无法正确检查文件是否存在或读取属性的问题。还修复了在64位系统中进行特殊数值计算时可能出现的错误。"
+        "tag": "v2.0.36",
+        "publishedAt": 1798541599000,
+        "summaryZh": "修复窗口、菜单、文件路径和剪贴板处理等多处崩溃及异常。改善大文件读取、长路径处理和内存管理，提升脚本运行的稳定性。"
       }
     },
     {
@@ -2521,6 +2519,103 @@
         "tag": "v0.15",
         "publishedAt": 1790035938000,
         "summaryZh": "新增分屏快捷键、批量关闭标签以及查找并标记行的功能。改进关键字自动补全，支持更多文本编码，并修复启动时读取会话文件失败导致的崩溃。"
+      }
+    },
+    {
+      "id": "windynamicdesktop",
+      "repository": "t1m0thyj/WinDynamicDesktop",
+      "name": "WinDynamicDesktop 动态壁纸",
+      "tagline": "让桌面壁纸随一天的时间变化",
+      "summary": "免费开源的桌面壁纸工具，可以根据日出日落时间自动切换不同的壁纸。支持自定义主题和手动设置时间，无需付费订阅。",
+      "category": "system",
+      "tags": [
+        "桌面美化",
+        "动态壁纸",
+        "主题",
+        "自动切换"
+      ],
+      "featured": false,
+      "beginnerBadges": [
+        "免费开源",
+        "便携免安装"
+      ],
+      "gpuHint": "none",
+      "installStrategy": {
+        "preferredMode": "installer",
+        "assetPatterns": {
+          "installerX64": "WinDynamicDesktop_{version}_x64_Setup.exe",
+          "installerArm64": "WinDynamicDesktop_{version}_arm64_Setup.exe",
+          "portableX64": "WinDynamicDesktop_{version}_x64_Portable.exe",
+          "portableArm64": "WinDynamicDesktop_{version}_arm64_Portable.exe"
+        },
+        "smartScreenTip": true
+      },
+      "latestSnapshot": {
+        "tag": "v5.7.0",
+        "publishedAt": 1781614182000,
+        "summaryZh": "新增两套抽象壁纸主题，完善深色界面并减轻主题预览的资源占用。修复电脑从睡眠中恢复后壁纸可能不更新的问题，并减少对系统启动速度的影响。"
+      }
+    },
+    {
+      "id": "rss-guard",
+      "repository": "martinrotter/rssguard",
+      "name": "RSS Guard 订阅阅读器",
+      "tagline": "把常看的新闻与博客集中起来阅读",
+      "summary": "免费开源的订阅阅读器，可集中管理 RSS 和 Atom 新闻、博客等内容。无需付费即可本地阅读，可选连接外部账户同步订阅，第三方服务的费用另计。",
+      "category": "productivity",
+      "tags": [
+        "RSS",
+        "资讯阅读",
+        "订阅",
+        "新闻"
+      ],
+      "featured": false,
+      "beginnerBadges": [
+        "免费开源"
+      ],
+      "gpuHint": "none",
+      "installStrategy": {
+        "preferredMode": "installer",
+        "assetPatterns": {
+          "installerX64": "rssguard-{version}-web-qt6-win10.exe"
+        },
+        "smartScreenTip": true
+      },
+      "latestSnapshot": {
+        "tag": "5.3.1",
+        "publishedAt": 1797240419000,
+        "summaryZh": "新增谷歌日历整合和可搜索的功能快捷面板，也可以在打开文章时获取完整正文。改进订阅导入与未读文章导航，让附件下载更方便。"
+      }
+    },
+    {
+      "id": "wave-terminal",
+      "repository": "wavetermdev/waveterm",
+      "name": "Wave Terminal 终端",
+      "tagline": "在终端里同时查看文件和运行状态",
+      "summary": "免费开源的图形化终端，可将命令行、文件预览和远程连接组合在同一工作区。适合有一定命令行基础的用户，外部服务或模型费用需按实际使用承担。",
+      "category": "dev",
+      "tags": [
+        "终端",
+        "远程连接",
+        "文件预览",
+        "开发工具"
+      ],
+      "featured": false,
+      "beginnerBadges": [
+        "免费开源"
+      ],
+      "gpuHint": "none",
+      "installStrategy": {
+        "preferredMode": "installer",
+        "assetPatterns": {
+          "installerX64": "Wave-win32-x64-{version}.msi"
+        },
+        "smartScreenTip": true
+      },
+      "latestSnapshot": {
+        "tag": "v0.14.5",
+        "publishedAt": 1776355314000,
+        "summaryZh": "新增进程查看器，可查看本地和远程电脑的处理器及内存占用。支持快捷键显示或隐藏终端窗口，并改进拖入文件、设置文件编辑及网页组件导航。"
       }
     }
   ]
