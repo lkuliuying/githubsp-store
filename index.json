@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": 1798598407261,
+  "generatedAt": 1798685809041,
   "sourceRepo": "lkuliuying/githubsp-store",
   "categories": [
     {
@@ -150,7 +150,7 @@
         "tag": "v2.2.12",
         "publishedAt": 1798202924000,
         "summaryZh": "本地模型库重新设计，可按电脑硬件推荐模型，下载支持断点续传。智能助手的进度展示更加清晰，并修复聊天中断、部分模型连接和本地模型运行问题。",
-        "stars": 54912
+        "stars": 54981
       },
       "homepage": "https://www.cherry-ai.com/",
       "alternativesForKeywords": [
@@ -191,7 +191,7 @@
         "tag": "v0.8.8",
         "publishedAt": 1793158314000,
         "summaryZh": "这次更新修补了安全问题。开启本机接口时，可以指定允许访问的主机。",
-        "stars": 46941
+        "stars": 46972
       },
       "homepage": "https://jan.ai/",
       "alternativesForKeywords": [
@@ -231,7 +231,7 @@
         "tag": "v0.40.26",
         "publishedAt": 1798087417000,
         "summaryZh": "提高 Muse Glimmer 系列模型调用工具的可靠性，并加快兼容 OpenAI 接口的长文本流式回复。修复历史工具调用参数为空时可能报错的问题。",
-        "stars": 191764
+        "stars": 191991
       },
       "homepage": "https://ollama.com/",
       "alternativesForKeywords": [
@@ -272,7 +272,7 @@
         "tag": "v0.10.3",
         "publishedAt": 1796658757000,
         "summaryZh": "加入了 Cohere 2.0 模型。修复了程序首次启动时可能忽略远程控制参数的问题。",
-        "stars": 44204
+        "stars": 44405
       },
       "alternativesForKeywords": [
         "dictation",
@@ -311,7 +311,7 @@
         "tag": "v2.15.0",
         "publishedAt": 1735134274000,
         "summaryZh": "新增高保真放大模型，界面也支持中文等多种语言。新版安装包修正了高保真模型无法工作的问题。",
-        "stars": 55158
+        "stars": 55315
       },
       "homepage": "https://upscayl.org/",
       "alternativesForKeywords": [
@@ -352,7 +352,7 @@
         "tag": "3.0.7",
         "publishedAt": 1746839641000,
         "summaryZh": "这次主要更新了 Mac 版的签名和截图功能。发布说明没有列出 Windows 专属变化。",
-        "stars": 19258
+        "stars": 19255
       },
       "alternativesForKeywords": [
         "ocr",
@@ -391,7 +391,7 @@
         "tag": "v12.1.0",
         "publishedAt": 1771852172000,
         "summaryZh": "增加了 DeepL、腾讯云等翻译选项，也能查更多词典。代理开关设置错误的问题已修复。",
-        "stars": 18165
+        "stars": 18167
       }
     },
     {
@@ -426,7 +426,7 @@
         "tag": "v3.10.0",
         "publishedAt": 1740444099000,
         "summaryZh": "添加模型时，在线服务现在有单独的入口。配置 Groq、OpenAI 和 Mistral 更方便了。",
-        "stars": 77335
+        "stars": 77332
       },
       "alternativesForKeywords": [
         "rag",
@@ -505,9 +505,9 @@
         "smartScreenTip": true
       },
       "latestSnapshot": {
-        "tag": "v4.0.65",
-        "publishedAt": 1798505235000,
-        "summaryZh": "新增 Grok Build 桌面端账号和用量管理，统计数据可导出，并修复 Claude 登录代理及 Codex 生图工具丢失等问题。启用桌面端第三方供应商同步前须注意，发布说明称请求及密钥会经过 Grok Build 服务端。"
+        "tag": "v4.0.66",
+        "publishedAt": 1798647301000,
+        "summaryZh": "Windows 支持一键恢复历史会话，可自定义隐私过滤规则，并修复用量重复累计和数据库损坏后无法启动的问题。已配置 Kimi For Coding 的用户需留意旧模型停用安排，发布说明提示手动检查模型映射。"
       }
     },
     {
@@ -935,10 +935,9 @@
         "smartScreenTip": true
       },
       "latestSnapshot": {
-        "tag": "v2.7.2",
-        "publishedAt": 1797997686000,
-        "summaryZh": "修复重启后下载历史中出现重复记录的问题，删除失败任务时也能正确清理暂停的传输。插件会读取已保存的设置，手机网页端的操作体验有所改善。",
-        "stars": 60233
+        "tag": "v2.7.3",
+        "publishedAt": 1798610882000,
+        "summaryZh": "下载进度每十秒保存一次，Windows 退出时也会保存会话，改善中断后恢复下载的可靠性。修复继承全局代理的任务重试和部分视频下载连接显示问题，并改善小型媒体流下载速度。"
       }
     },
     {
@@ -2616,6 +2615,103 @@
         "tag": "v0.14.5",
         "publishedAt": 1776355314000,
         "summaryZh": "新增进程查看器，可查看本地和远程电脑的处理器及内存占用。支持快捷键显示或隐藏终端窗口，并改进拖入文件、设置文件编辑及网页组件导航。"
+      }
+    },
+    {
+      "id": "onlyoffice",
+      "repository": "ONLYOFFICE/DesktopEditors",
+      "name": "ONLYOFFICE 桌面办公套件",
+      "tagline": "免费编辑文档表格幻灯片和PDF",
+      "summary": "免费开源的本地办公套件，支持编辑常见的文字文档、电子表格、演示文稿和 PDF。可离线使用，在线协作和可选 AI 插件可能需要外部服务或付费账号。",
+      "category": "productivity",
+      "tags": [
+        "办公套件",
+        "文档",
+        "电子表格",
+        "PDF",
+        "演示文稿"
+      ],
+      "featured": false,
+      "beginnerBadges": [
+        "免费开源",
+        "中文界面"
+      ],
+      "gpuHint": "none",
+      "installStrategy": {
+        "preferredMode": "installer",
+        "assetPatterns": {
+          "installerX64": "DesktopEditors_x64.exe",
+          "installerArm64": "DesktopEditors_arm64.exe"
+        },
+        "smartScreenTip": true
+      },
+      "latestSnapshot": {
+        "tag": "v10.0.0",
+        "publishedAt": 1791886738000,
+        "summaryZh": "重新设计首页，新增演示文稿视频导出，并改善表格性能及文档编辑。AI 工具改为可选插件，支持更多辅助操作。此次为重建版本，部分旧设置需要重新配置。"
+      }
+    },
+    {
+      "id": "microsoft-edit",
+      "repository": "microsoft/edit",
+      "name": "Microsoft Edit 文本编辑器",
+      "tagline": "无需离开终端即可快速编辑文本",
+      "summary": "免费开源的终端文本编辑器，支持鼠标、多文档、查找替换及代码语法高亮。适合经常使用命令行的用户，安装后可在终端中打开文本文件。",
+      "category": "dev",
+      "tags": [
+        "终端",
+        "文本编辑",
+        "代码",
+        "语法高亮"
+      ],
+      "featured": false,
+      "beginnerBadges": [
+        "免费开源"
+      ],
+      "gpuHint": "none",
+      "installStrategy": {
+        "preferredMode": "installer",
+        "assetPatterns": {
+          "installerX64": "edit-{version}-x86_64-windows-setup.exe",
+          "installerArm64": "edit-{version}-aarch64-windows-setup.exe"
+        },
+        "smartScreenTip": true
+      },
+      "latestSnapshot": {
+        "tag": "v2.1.0",
+        "publishedAt": 1798073401000,
+        "summaryZh": "代码高亮支持的语言从十四种增加到三十种，并提升了高亮速度。新增 Windows 安装器、自动缩进，修复多项撤销重做问题。"
+      }
+    },
+    {
+      "id": "qmplay2",
+      "repository": "zaps166/QMPlay2",
+      "name": "QMPlay2 音视频播放器",
+      "tagline": "轻松播放本地音乐和多种视频",
+      "summary": "免费开源的多媒体播放器，可播放多种本地音视频格式并提供画质与字幕设置。基本播放无需付费，在线内容功能受对应服务和网络条件影响。",
+      "category": "media",
+      "tags": [
+        "播放器",
+        "视频",
+        "音乐",
+        "字幕"
+      ],
+      "featured": false,
+      "beginnerBadges": [
+        "免费开源"
+      ],
+      "gpuHint": "none",
+      "installStrategy": {
+        "preferredMode": "installer",
+        "assetPatterns": {
+          "installerX64": "QMPlay2-Win64-{version}.exe"
+        },
+        "smartScreenTip": true
+      },
+      "latestSnapshot": {
+        "tag": "26.12.21",
+        "publishedAt": 1797867531000,
+        "summaryZh": "新增画面色调、旋转和移动设置，改进高质量缩小画面的效果。修复部分视频色彩、缩放和宽高比显示错误。"
       }
     }
   ]
