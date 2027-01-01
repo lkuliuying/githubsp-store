@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": 1798685809041,
+  "generatedAt": 1798772012506,
   "sourceRepo": "lkuliuying/githubsp-store",
   "categories": [
     {
@@ -505,9 +505,9 @@
         "smartScreenTip": true
       },
       "latestSnapshot": {
-        "tag": "v4.0.66",
-        "publishedAt": 1798647301000,
-        "summaryZh": "Windows 支持一键恢复历史会话，可自定义隐私过滤规则，并修复用量重复累计和数据库损坏后无法启动的问题。已配置 Kimi For Coding 的用户需留意旧模型停用安排，发布说明提示手动检查模型映射。"
+        "tag": "v4.0.67",
+        "publishedAt": 1798729367000,
+        "summaryZh": "新增本地 AI 编程年度报告和按供应商设置代理的功能，可以将报告保存为图片。修复用量统计错误及技能导入失败后残留文件等问题。"
       }
     },
     {
@@ -896,10 +896,9 @@
         "smartScreenTip": true
       },
       "latestSnapshot": {
-        "tag": "v2.0.0",
-        "publishedAt": 1795649908000,
-        "summaryZh": "新增 FTP 等下载方式。还可以按文件后缀把下载内容自动分到不同文件夹。",
-        "stars": 30620
+        "tag": "v2.1.0",
+        "publishedAt": 1798764814000,
+        "summaryZh": "新增最近下载目录、下载结束自动退出和界面缩放，扩展插件也能分批加载大型文件列表。改善 Windows 多连接大文件下载卡住、文件名解码及失败原因显示。"
       },
       "alternativesForKeywords": [
         "downloader",
@@ -1412,9 +1411,9 @@
         "smartScreenTip": true
       },
       "latestSnapshot": {
-        "tag": "v2.5.1",
-        "publishedAt": 1798006232000,
-        "summaryZh": "新增 UMD 电子书格式、自定义文字识别插件及书内页数显示，插件沙箱提升了安全性。优化图片查看和书库列表速度，修复拖入图书后路径丢失及阅读界面遮挡的问题。"
+        "tag": "v2.5.2",
+        "publishedAt": 1798766643000,
+        "summaryZh": "新增二十四个真人朗读音色并扩展语音插件支持，不同语音的额度消耗有所调整。修复部分朗读插件报错以及开启同步后新设备登录提示数据源不一致的问题。"
       },
       "alternativesForKeywords": [
         "epub-reader",
@@ -2712,6 +2711,103 @@
         "tag": "26.12.21",
         "publishedAt": 1797867531000,
         "summaryZh": "新增画面色调、旋转和移动设置，改进高质量缩小画面的效果。修复部分视频色彩、缩放和宽高比显示错误。"
+      }
+    },
+    {
+      "id": "rainmeter",
+      "repository": "Rainmeter/rainmeter",
+      "name": "Rainmeter 桌面小组件",
+      "tagline": "自由打造桌面时钟和各类信息组件",
+      "summary": "免费开源的桌面美化工具，可显示时间、系统状态等信息，并支持更换自定义皮肤。新版支持 Windows 11 和较新的 64 位 Windows 10，复杂皮肤需要自行配置。",
+      "category": "system",
+      "tags": [
+        "桌面美化",
+        "小组件",
+        "皮肤",
+        "系统监控"
+      ],
+      "featured": false,
+      "beginnerBadges": [
+        "免费开源"
+      ],
+      "gpuHint": "none",
+      "installStrategy": {
+        "preferredMode": "installer",
+        "assetPatterns": {
+          "installerX64": "Rainmeter-*.exe"
+        },
+        "smartScreenTip": true
+      },
+      "latestSnapshot": {
+        "tag": "v5.0.4.5450",
+        "publishedAt": 1798755720000,
+        "summaryZh": "修复预览桌面时皮肤可能冻结和高分屏缩放错误的问题。改善图像加载与组件缩放的内存占用，并修正部分系统监控图表显示异常。"
+      }
+    },
+    {
+      "id": "translucenttb",
+      "repository": "TranslucentTB/TranslucentTB",
+      "name": "TranslucentTB 任务栏美化",
+      "tagline": "让 Windows 任务栏呈现透明或自定义颜色",
+      "summary": "免费开源的任务栏美化工具，可以根据窗口状态调整任务栏透明度、颜色或模糊效果。此目录提供 Windows 11 便携版本，旧系统请查看官方兼容说明。",
+      "category": "system",
+      "tags": [
+        "任务栏",
+        "桌面美化",
+        "透明效果",
+        "Windows 11"
+      ],
+      "featured": false,
+      "beginnerBadges": [
+        "免费开源",
+        "便携免安装"
+      ],
+      "gpuHint": "none",
+      "installStrategy": {
+        "preferredMode": "portable_zip",
+        "assetPatterns": {
+          "portableX64": "TranslucentTB-portable-x64.zip",
+          "portableArm64": "TranslucentTB-portable-arm64.zip"
+        },
+        "smartScreenTip": true
+      },
+      "latestSnapshot": {
+        "tag": "2026.4",
+        "publishedAt": 1795645717000,
+        "summaryZh": "修复任务栏出现白色方块、自动隐藏任务栏在菜单打开时消失等问题。改善节电模式兼容性，并减少部分电脑上的启动错误。"
+      }
+    },
+    {
+      "id": "open-tablet-driver",
+      "repository": "OpenTabletDriver/OpenTabletDriver",
+      "name": "OpenTabletDriver 数位板工具",
+      "tagline": "自定义数位板映射和手写输入",
+      "summary": "免费开源的数位板设置工具，可调整兼容数位板的工作区域、灵敏度等参数。使用前应确认设备型号在支持列表中，并按官方说明准备必要的运行库。",
+      "category": "system",
+      "tags": [
+        "数位板",
+        "手写输入",
+        "绘图工具",
+        "设备设置"
+      ],
+      "featured": false,
+      "beginnerBadges": [
+        "免费开源",
+        "便携免安装"
+      ],
+      "gpuHint": "none",
+      "installStrategy": {
+        "preferredMode": "portable_zip",
+        "assetPatterns": {
+          "portableX64": "OpenTabletDriver-{version}_win-x64.zip",
+          "portableArm64": "OpenTabletDriver-{version}_win-arm64.zip"
+        },
+        "smartScreenTip": true
+      },
+      "latestSnapshot": {
+        "tag": "v0.6.8.1",
+        "publishedAt": 1793235310000,
+        "summaryZh": "修复 Windows 使用异步笔迹滤镜时后台程序立即崩溃的问题。改善定时器初始化及滤镜处理逻辑，降低同类故障再次出现的可能性。"
       }
     }
   ]
