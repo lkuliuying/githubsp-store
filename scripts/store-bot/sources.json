@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": 1798772012506,
+  "generatedAt": 1798858430512,
   "sourceRepo": "lkuliuying/githubsp-store",
   "categories": [
     {
@@ -1486,9 +1486,9 @@
         "smartScreenTip": true
       },
       "latestSnapshot": {
-        "tag": "v3.7.27",
-        "publishedAt": 1797799905000,
-        "summaryZh": "修复了退出共享笔记后，其他成员的部分内容可能一起被删除的问题。重新加密遇到只读共享内容时，不再产生冲突或重复提示。"
+        "tag": "v3.7.28",
+        "publishedAt": 1798834131000,
+        "summaryZh": "新增查找相关笔记的能力，并修正导入 Markdown 文件夹或 Obsidian 笔记库时读取目录外文件的问题。加固笔记归档和印象笔记文件的导入处理，防止不安全的链接及异常资源影响导入。"
       },
       "homepage": "https://joplinapp.org/",
       "alternativesForKeywords": [
@@ -1683,9 +1683,9 @@
         "smartScreenTip": true
       },
       "latestSnapshot": {
-        "tag": "v3.4.0",
-        "publishedAt": 1796164266000,
-        "summaryZh": "新增录音状态显示，可以看见哪些音源正在录制。录音期间如果程序意外退出，重开后可以尝试恢复已录下的内容。"
+        "tag": "v3.5.0",
+        "publishedAt": 1798843269000,
+        "summaryZh": "新增个人词典，能够自动替换经常识错的人名和专业术语，转写期间也可继续使用软件。支持暂停和恢复录音、续转已停止的任务，并改善 Windows 听写指示器可能卡住的问题。"
       }
     },
     {
@@ -1851,9 +1851,9 @@
         "smartScreenTip": true
       },
       "latestSnapshot": {
-        "tag": "release/v2.9.3",
-        "publishedAt": 1791759601000,
-        "summaryZh": "加快 NTFS 磁盘扫描，降低文件监视和遍历时的内存占用。修复横向滚动时列表列错位的问题。"
+        "tag": "release/v2.10.9",
+        "publishedAt": 1798826326000,
+        "summaryZh": "新增资源管理器右键扫描、虚拟磁盘与 WSL 2 扫描和云存储清理功能。提升大型磁盘扫描及图表交互速度，修复刷新后大小显示不正确和文件树崩溃等问题。"
       }
     },
     {
@@ -2019,9 +2019,9 @@
         "smartScreenTip": true
       },
       "latestSnapshot": {
-        "tag": "v9.21.0",
-        "publishedAt": 1797570490000,
-        "summaryZh": "新增 Windows ARM64 原生版本，并改善书籍编辑后的阅读标注定位和批量修改书籍信息功能。修复多项安全问题，并提高图片格式转换和朗读的稳定性。"
+        "tag": "v9.22.0",
+        "publishedAt": 1798784916000,
+        "summaryZh": "修复多个重要安全问题，降低恶意电子书和内容服务器输入带来的风险，并新增严重安全更新提示。改进全文搜索和多种格式转换，修复阅读标注或书签丢失及部分 Windows 文字显示异常。"
       }
     },
     {
@@ -2415,9 +2415,9 @@
         "smartScreenTip": true
       },
       "latestSnapshot": {
-        "tag": "v26.12.11",
-        "publishedAt": 1798296583000,
-        "summaryZh": "改进网页剪藏及富文本转 Markdown 的效果，保留代码缩进和链接。笔记预览与导出支持提示块样式，同时加强跨设备剪贴板传输的隐私保护。"
+        "tag": "v27.1.0",
+        "publishedAt": 1798792664000,
+        "summaryZh": "修复复制、移动及导出笔记时可能丢失链接之间文字的问题，同名图片和附件也会分别保存。新增通过右键菜单批量勾选、取消勾选待办事项的功能，并更新多国语言翻译。"
       }
     },
     {
@@ -2808,6 +2808,103 @@
         "tag": "v0.6.8.1",
         "publishedAt": 1793235310000,
         "summaryZh": "修复 Windows 使用异步笔迹滤镜时后台程序立即崩溃的问题。改善定时器初始化及滤镜处理逻辑，降低同类故障再次出现的可能性。"
+      }
+    },
+    {
+      "id": "krokiet",
+      "repository": "qarmin/czkawka",
+      "name": "Krokiet 重复文件清理",
+      "tagline": "快速找出重复文件和无用数据",
+      "summary": "免费开源的图形化磁盘整理工具，可查找重复文件、相似图片及空文件夹等内容。扫描后需要自己确认清理项，部分视频功能可能需要额外组件。",
+      "category": "system",
+      "tags": [
+        "重复文件",
+        "磁盘清理",
+        "相似图片",
+        "空间管理"
+      ],
+      "featured": false,
+      "beginnerBadges": [
+        "免费开源",
+        "便携免安装"
+      ],
+      "gpuHint": "none",
+      "installStrategy": {
+        "preferredMode": "portable_exe",
+        "assetPatterns": {
+          "portableX64": "windows_krokiet_on_windows_skia_opengl.exe"
+        },
+        "smartScreenTip": true
+      },
+      "latestSnapshot": {
+        "tag": "12.0.2",
+        "publishedAt": 1788983294000,
+        "summaryZh": "修复弹窗按钮文字被截断及弹窗位置不合理的问题。新增通过启动参数直接发起扫描的功能，同时继续维护新一代 Krokiet 图形界面。"
+      }
+    },
+    {
+      "id": "lan-mouse",
+      "repository": "feschber/lan-mouse",
+      "name": "Lan Mouse 键鼠共享",
+      "tagline": "用一套键盘鼠标控制多台电脑",
+      "summary": "免费开源的跨平台键鼠共享工具，通过网络在 Windows、Linux 和 macOS 电脑之间切换操作。需要在相关电脑上安装并配置连接，接收端没有实体鼠标时可能看不到光标。",
+      "category": "network",
+      "tags": [
+        "键鼠共享",
+        "局域网",
+        "多设备",
+        "跨平台"
+      ],
+      "featured": false,
+      "beginnerBadges": [
+        "免费开源",
+        "便携版本可选"
+      ],
+      "gpuHint": "none",
+      "installStrategy": {
+        "preferredMode": "installer",
+        "assetPatterns": {
+          "installerX64": "lan-mouse-setup-x86_64.exe",
+          "portableX64": "lan-mouse-windows-x86_64.zip"
+        },
+        "smartScreenTip": true
+      },
+      "latestSnapshot": {
+        "tag": "v0.12.0",
+        "publishedAt": 1798127217000,
+        "summaryZh": "新增单实例运行支持，改善 Windows 与 macOS 之间的滚轮方向和鼠标移动处理。修复连接主机名解析失败后无法重新尝试、设备断开后鼠标按钮状态未清除等问题。"
+      }
+    },
+    {
+      "id": "pinta",
+      "repository": "PintaProject/Pinta",
+      "name": "Pinta 轻量绘图",
+      "tagline": "轻松绘图和编辑日常图片",
+      "summary": "免费开源的图片绘制与编辑工具，支持图层、画笔、颜色调整和常见图像处理。适合截图修饰与简单设计，不需要购买订阅。",
+      "category": "media",
+      "tags": [
+        "图片编辑",
+        "绘图",
+        "图层",
+        "截图修饰"
+      ],
+      "featured": false,
+      "beginnerBadges": [
+        "免费开源"
+      ],
+      "gpuHint": "none",
+      "installStrategy": {
+        "preferredMode": "installer",
+        "assetPatterns": {
+          "installerX64": "Pinta-x86_64.exe",
+          "installerArm64": "Pinta-arm64.exe"
+        },
+        "smartScreenTip": true
+      },
+      "latestSnapshot": {
+        "tag": "3.1.2",
+        "publishedAt": 1775150859000,
+        "summaryZh": "修复部分图标无法加载、右键点击图层和调整色阶时可能出现的崩溃。改善渐变工具的撤销记录，并新增图层右键菜单的上移和下移选项。"
       }
     }
   ]
